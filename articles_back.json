@@ -1,0 +1,1951 @@
+
+[
+  {
+    "title": "Apa Itu Psikologi?",
+    "slug": "pengertian-psikologi",
+    "category_slug": "human-behavior",
+    "content": [
+      {
+        "slide": 1,
+        "title": "Memahami Diri dan Perilaku Manusia",
+        "text": "Mengapa seseorang dapat merasa gugup ketika berbicara di depan umum? Mengapa dua orang dapat memberikan respons berbeda terhadap situasi yang sama? Pertanyaan seperti ini menunjukkan bahwa pikiran, perasaan, dan perilaku manusia merupakan fenomena yang kompleks. Psikologi mempelajari fenomena tersebut secara sistematis untuk memahami bagaimana manusia berpikir, merasakan sesuatu, dan bertindak."
+      },
+      {
+        "slide": 2,
+        "title": "Definisi dan Ruang Lingkup Psikologi",
+        "text": "Psikologi adalah ilmu yang mempelajari pikiran dan perilaku melalui pendekatan ilmiah. Pikiran mencakup proses mental seperti persepsi, ingatan, perhatian, dan penalaran. Perilaku mencakup tindakan yang dapat diamati, seperti berbicara, belajar, dan berinteraksi. Psikologi tidak hanya membahas gangguan mental, tetapi juga perkembangan manusia, pendidikan, hubungan sosial, kepribadian, serta proses kognitif."
+      },
+      {
+        "slide": 3,
+        "title": "Bagaimana Psikologi Menghasilkan Pengetahuan?",
+        "text": "Psikologi menggunakan metode ilmiah untuk menguji pertanyaan tentang manusia. Prosesnya dapat dimulai dengan pengamatan, perumusan pertanyaan, penyusunan hipotesis, pengumpulan data, dan analisis hasil. Peneliti dapat menggunakan eksperimen, survei, wawancara, atau observasi sesuai tujuan penelitian. Kesimpulan psikologis harus didasarkan pada bukti yang dapat diperiksa, bukan semata-mata pendapat atau pengalaman pribadi."
+      },
+      {
+        "slide": 4,
+        "title": "Manfaat dan Batasan Psikologi",
+        "text": "Pengetahuan psikologi dapat membantu memahami proses belajar, meningkatkan kualitas interaksi, mengenali pengaruh lingkungan, dan mengembangkan pendekatan untuk mendukung kesejahteraan manusia. Namun, perilaku seseorang tidak dapat dijelaskan hanya dari satu faktor. Kondisi biologis, pengalaman, proses berpikir, dan lingkungan dapat saling berinteraksi. Karena itu, psikologi berusaha memahami manusia secara menyeluruh dan tidak menggunakan satu pengamatan untuk langsung memberi kesimpulan tentang seseorang."
+      }
+    ],
+    "glossary": {
+      "Psikologi": "Ilmu yang mempelajari pikiran dan perilaku melalui metode ilmiah.",
+      "Perilaku": "Tindakan atau respons organisme yang dapat diamati.",
+      "Proses mental": "Aktivitas internal seperti berpikir, mengingat, mempersepsi, dan merasakan.",
+      "Hipotesis": "Dugaan atau penjelasan sementara yang dapat diuji melalui penelitian.",
+      "Metode ilmiah": "Prosedur sistematis untuk memperoleh pengetahuan berdasarkan bukti."
+    },
+    "references": [
+      {
+        "title": "OpenStax - Psychology 2e, Chapter 1: Introduction to Psychology",
+        "url": "https://openstax.org/books/psychology-2e/pages/1-introduction"
+      },
+      {
+        "title": "OpenStax - Psychology 2e, Section 1.1: What Is Psychology?",
+        "url": "https://openstax.org/books/psychology-2e/pages/1-1-what-is-psychology"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "title": "Memahami Perilaku Manusia",
+    "slug": "memahami-perilaku-manusia",
+    "category_slug": "human-behavior",
+    "content": [
+      {
+        "slide": 1,
+        "title": "Mengapa Perilaku Manusia Berbeda?",
+        "text": "Dua siswa dapat menghadapi ujian yang sama, tetapi menunjukkan respons berbeda. Seseorang mungkin langsung menyusun jadwal belajar, sedangkan orang lain memilih menunda. Perbedaan tersebut tidak selalu menunjukkan bahwa salah satu orang lebih rajin atau lebih malas. Perilaku dipengaruhi oleh berbagai faktor yang saling berhubungan, sehingga memahami tindakan manusia memerlukan pengamatan terhadap konteksnya."
+      },
+      {
+        "slide": 2,
+        "title": "Faktor yang Memengaruhi Perilaku",
+        "text": "Perilaku manusia dipengaruhi oleh faktor biologis, psikologis, dan sosial-lingkungan. Faktor biologis meliputi kondisi tubuh, sistem saraf, dan faktor genetik. Faktor psikologis mencakup pikiran, emosi, motivasi, serta pengalaman belajar. Sementara itu, faktor sosial-lingkungan mencakup keluarga, teman sebaya, budaya, norma, dan situasi tempat seseorang berada. Faktor-faktor tersebut tidak bekerja secara terpisah, melainkan dapat saling memengaruhi."
+      },
+      {
+        "slide": 3,
+        "title": "Hubungan Individu dan Lingkungan",
+        "text": "Perilaku terbentuk melalui interaksi antara karakteristik individu dan lingkungan. Sebagai contoh, kebiasaan berbicara dalam kelompok dapat dipengaruhi oleh pengalaman sebelumnya, rasa percaya diri, norma kelompok, dan respons orang lain. Lingkungan dapat memperkuat atau menghambat suatu perilaku, sedangkan tindakan individu juga dapat mengubah lingkungan sosialnya. Oleh karena itu, perilaku tidak tepat dijelaskan hanya dengan menyalahkan kepribadian atau keadaan lingkungan."
+      },
+      {
+        "slide": 4,
+        "title": "Memahami Perilaku Secara Objektif",
+        "text": "Untuk memahami perilaku secara lebih akurat, perhatikan tindakan yang benar-benar terjadi, situasi yang melatarbelakanginya, dan informasi pendukung yang tersedia. Hindari menyimpulkan sifat seseorang hanya dari satu kejadian. Dalam penelitian, psikolog menggunakan observasi, wawancara, survei, dan eksperimen untuk menguji penjelasan. Pendekatan ini membantu membedakan fakta yang diamati dari asumsi pribadi."
+      }
+    ],
+    "glossary": {
+      "Perilaku": "Respons atau tindakan organisme terhadap kondisi internal maupun lingkungan.",
+      "Faktor biologis": "Aspek tubuh dan sistem biologis yang berkontribusi terhadap proses dan perilaku manusia.",
+      "Faktor psikologis": "Proses mental dan pengalaman individu yang memengaruhi respons.",
+      "Faktor sosial": "Pengaruh hubungan, kelompok, norma, dan budaya terhadap individu.",
+      "Observasi": "Pengamatan sistematis terhadap fenomena atau perilaku."
+    },
+    "references": [
+      {
+        "title": "OpenStax - Psychology 2e, Chapter 1: Introduction to Psychology",
+        "url": "https://openstax.org/books/psychology-2e/pages/1-introduction"
+      },
+      {
+        "title": "OpenStax - Psychology 2e, Chapter 2: Psychological Research",
+        "url": "https://openstax.org/books/psychology-2e/pages/2-introduction"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "title": "Emosi dan Pengaruhnya terhadap Perilaku",
+    "slug": "emosi-dan-perilaku",
+    "category_slug": "human-behavior",
+    "content": [
+      {
+        "slide": 1,
+        "title": "Emosi dalam Kehidupan Sehari-hari",
+        "text": "Ketika menerima kabar baik, seseorang mungkin merasa senang dan ingin membagikannya kepada orang lain. Sebaliknya, ketika menghadapi kegagalan, seseorang dapat merasa kecewa dan memilih untuk menyendiri sementara waktu. Emosi merupakan bagian dari kehidupan manusia dan dapat memengaruhi perhatian, penilaian, keputusan, serta interaksi sosial. Namun, emosi tidak selalu menentukan tindakan secara langsung."
+      },
+      {
+        "slide": 2,
+        "title": "Pengertian dan Komponen Emosi",
+        "text": "Emosi adalah respons kompleks terhadap suatu peristiwa atau keadaan yang melibatkan pengalaman subjektif, perubahan fisiologis, dan kecenderungan untuk bertindak. Pengalaman subjektif merupakan perasaan yang disadari seseorang. Komponen fisiologis mencakup perubahan aktivitas tubuh, seperti denyut jantung. Sementara itu, kecenderungan tindakan berkaitan dengan kesiapan merespons situasi. Ketiga komponen tersebut dapat saling berhubungan, tetapi tidak selalu muncul dengan pola yang sama pada setiap orang."
+      },
+      {
+        "slide": 3,
+        "title": "Bagaimana Emosi Memengaruhi Perilaku?",
+        "text": "Emosi dapat memengaruhi cara seseorang memperhatikan informasi dan menilai suatu keadaan. Rasa takut, misalnya, dapat meningkatkan perhatian terhadap kemungkinan ancaman. Kegembiraan dapat mendorong seseorang untuk berinteraksi atau mengeksplorasi lingkungan. Meski demikian, pengaruh emosi bergantung pada konteks, pengalaman, dan kemampuan regulasi emosi. Seseorang tetap dapat mempertimbangkan konsekuensi dan memilih tindakan meskipun sedang mengalami emosi yang kuat."
+      },
+      {
+        "slide": 4,
+        "title": "Mengenali dan Mengelola Emosi",
+        "text": "Langkah awal dalam memahami emosi adalah mengenali apa yang sedang dirasakan dan situasi yang memicunya. Seseorang dapat memberi nama pada emosinya, memperhatikan respons tubuh, lalu mempertimbangkan pilihan tindakan sebelum bereaksi. Strategi seperti mengambil jeda, menilai kembali situasi, dan berbicara dengan orang tepercaya dapat membantu pengelolaan emosi. Tujuannya bukan menghilangkan emosi, melainkan meresponsnya secara lebih adaptif."
+      }
+    ],
+    "glossary": {
+      "Emosi": "Respons kompleks yang melibatkan pengalaman subjektif, perubahan fisiologis, dan kecenderungan tindakan.",
+      "Pengalaman subjektif": "Pengalaman pribadi yang dirasakan dan disadari oleh individu.",
+      "Respons fisiologis": "Perubahan fungsi tubuh yang berkaitan dengan suatu keadaan atau stimulus.",
+      "Regulasi emosi": "Proses memengaruhi bagaimana emosi dialami dan diekspresikan.",
+      "Stimulus": "Peristiwa atau kondisi yang dapat memicu respons organisme."
+    },
+    "references": [
+      {
+        "title": "OpenStax - Psychology 2e, Chapter 10: Motivation and Emotion",
+        "url": "https://openstax.org/books/psychology-2e/pages/10-introduction"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "title": "Motivasi: Mengapa Manusia Bertindak?",
+    "slug": "motivasi-manusia",
+    "category_slug": "human-behavior",
+    "content": [
+      {
+        "slide": 1,
+        "title": "Apa yang Mendorong Seseorang Bertindak?",
+        "text": "Seseorang dapat belajar karena ingin memahami suatu materi, memperoleh nilai yang baik, atau memenuhi harapan orang lain. Tindakan yang terlihat sama belum tentu memiliki alasan yang sama. Psikologi mempelajari motivasi untuk memahami faktor yang mengarahkan, memulai, dan mempertahankan perilaku menuju tujuan tertentu."
+      },
+      {
+        "slide": 2,
+        "title": "Pengertian dan Jenis Motivasi",
+        "text": "Motivasi merupakan proses yang mengarahkan perilaku menuju tujuan atau pemenuhan kebutuhan. Motivasi intrinsik muncul ketika seseorang melakukan aktivitas karena minat atau kepuasan dari aktivitas itu sendiri. Motivasi ekstrinsik muncul ketika aktivitas dilakukan untuk memperoleh hasil yang terpisah dari aktivitas tersebut, seperti nilai, penghargaan, atau pengakuan. Dalam kehidupan nyata, kedua jenis motivasi ini dapat muncul bersamaan."
+      },
+      {
+        "slide": 3,
+        "title": "Faktor yang Membentuk Motivasi",
+        "text": "Motivasi dapat dipengaruhi oleh kebutuhan biologis, tujuan pribadi, harapan terhadap hasil, pengalaman sebelumnya, dan lingkungan sosial. Keyakinan seseorang terhadap kemampuannya untuk menyelesaikan tugas juga berperan dalam menentukan usaha yang diberikan. Sebagai contoh, siswa yang percaya bahwa kemampuan matematikanya dapat berkembang melalui latihan mungkin lebih bersedia mencoba soal yang sulit. Namun, motivasi dapat berubah sesuai kondisi dan pengalaman."
+      },
+      {
+        "slide": 4,
+        "title": "Menerapkan Pemahaman Motivasi",
+        "text": "Untuk mempertahankan usaha, seseorang dapat menetapkan tujuan yang jelas, membagi pekerjaan besar menjadi tahapan yang lebih kecil, dan mengevaluasi kemajuan secara berkala. Menghubungkan aktivitas dengan alasan yang bermakna juga dapat membantu menjaga keterlibatan. Penghargaan eksternal dapat berguna dalam situasi tertentu, tetapi tidak selalu cukup untuk mempertahankan minat jangka panjang. Strategi motivasi sebaiknya disesuaikan dengan kebutuhan dan konteks individu."
+      }
+    ],
+    "glossary": {
+      "Motivasi": "Proses yang mengarahkan dan mempertahankan perilaku menuju tujuan.",
+      "Motivasi intrinsik": "Dorongan melakukan aktivitas karena minat atau kepuasan dari aktivitas itu sendiri.",
+      "Motivasi ekstrinsik": "Dorongan melakukan aktivitas untuk memperoleh hasil atau konsekuensi di luar aktivitas tersebut.",
+      "Tujuan": "Hasil atau keadaan yang ingin dicapai melalui tindakan.",
+      "Efikasi diri": "Keyakinan seseorang terhadap kemampuannya untuk melakukan tindakan yang diperlukan dalam situasi tertentu."
+    },
+    "references": [
+      {
+        "title": "OpenStax - Psychology 2e, Chapter 10: Motivation and Emotion",
+        "url": "https://openstax.org/books/psychology-2e/pages/10-introduction"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "title": "Kebiasaan dan Proses Pembentukannya",
+    "slug": "pembentukan-kebiasaan",
+    "category_slug": "human-behavior",
+    "content": [
+      {
+        "slide": 1,
+        "title": "Mengapa Perilaku Tertentu Menjadi Kebiasaan?",
+        "text": "Sebagian tindakan dilakukan hampir tanpa perencanaan panjang karena sudah sering dilakukan dalam situasi yang sama. Contohnya adalah menyiapkan perlengkapan sekolah pada malam hari atau langsung membuka telepon setelah bangun tidur. Pengulangan dapat membuat suatu tindakan semakin mudah dilakukan dalam konteks tertentu. Namun, tidak semua perilaku yang diulang otomatis menjadi kebiasaan yang kuat."
+      },
+      {
+        "slide": 2,
+        "title": "Hubungan Kebiasaan dan Pembelajaran",
+        "text": "Kebiasaan dapat dipahami sebagai pola perilaku yang terbentuk melalui pengulangan dan pengalaman dalam konteks tertentu. Proses pembelajaran membantu individu menghubungkan situasi, tindakan, dan konsekuensi. Dalam pengondisian operan, konsekuensi setelah perilaku dapat meningkatkan atau menurunkan kemungkinan perilaku tersebut diulangi. Selain itu, seseorang juga dapat mempelajari perilaku dengan mengamati orang lain."
+      },
+      {
+        "slide": 3,
+        "title": "Peran Isyarat dan Konsekuensi",
+        "text": "Konteks lingkungan dapat menjadi isyarat yang memicu perilaku yang telah dipelajari. Misalnya, melihat meja belajar yang sudah disiapkan dapat mengingatkan seseorang untuk mulai mengerjakan tugas. Konsekuensi yang mengikuti perilaku juga dapat memengaruhi pengulangannya. Penguatan adalah konsekuensi yang meningkatkan kemungkinan perilaku terjadi kembali, sedangkan hukuman adalah konsekuensi yang menurunkannya. Istilah positif dan negatif dalam konsep ini berarti penambahan dan penghilangan stimulus, bukan baik dan buruk."
+      },
+      {
+        "slide": 4,
+        "title": "Membangun Perilaku yang Diinginkan",
+        "text": "Perubahan kebiasaan dapat dimulai dengan menentukan tindakan yang spesifik dan mengenali situasi yang biasanya mendahuluinya. Lingkungan dapat diatur agar perilaku yang diinginkan lebih mudah dilakukan, misalnya menyiapkan buku sebelum waktu belajar. Kemajuan dapat diamati secara berkala dan langkahnya disesuaikan jika diperlukan. Pembentukan kebiasaan tidak memiliki durasi yang sama untuk semua orang karena dipengaruhi oleh jenis perilaku, konteks, dan perbedaan individu."
+      }
+    ],
+    "glossary": {
+      "Kebiasaan": "Pola perilaku yang cenderung dilakukan berulang kali dalam konteks tertentu.",
+      "Pembelajaran": "Perubahan pengetahuan atau perilaku yang dihasilkan oleh pengalaman.",
+      "Pengondisian operan": "Proses pembelajaran ketika konsekuensi suatu perilaku memengaruhi kemungkinan perilaku itu diulangi.",
+      "Penguatan": "Konsekuensi yang meningkatkan kemungkinan suatu perilaku terjadi kembali.",
+      "Hukuman": "Konsekuensi yang menurunkan kemungkinan suatu perilaku terjadi kembali."
+    },
+    "references": [
+      {
+        "title": "OpenStax - Psychology 2e, Chapter 6: Learning",
+        "url": "https://openstax.org/books/psychology-2e/pages/6-introduction"
+      },
+      {
+        "title": "OpenStax - Psychology 2e, Section 6.3: Operant Conditioning",
+        "url": "https://openstax.org/books/psychology-2e/pages/6-3-operant-conditioning"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "title": "Persepsi: Bagaimana Manusia Memahami Dunia?",
+    "slug": "persepsi-manusia",
+    "category_slug": "human-behavior",
+    "content": [
+      {
+        "slide": 1,
+        "title": "Mengapa Orang Memahami Situasi Secara Berbeda?",
+        "text": "Dua orang dapat melihat kejadian yang sama tetapi memberikan penafsiran berbeda. Seseorang mungkin menganggap komentar singkat sebagai kritik, sementara orang lain menganggapnya sebagai informasi biasa. Perbedaan ini menunjukkan bahwa manusia tidak hanya menerima informasi dari lingkungan, tetapi juga mengolah dan menafsirkannya. Proses tersebut berkaitan dengan persepsi."
+      },
+      {
+        "slide": 2,
+        "title": "Pengertian Sensasi dan Persepsi",
+        "text": "Sensasi adalah proses ketika sistem indra menerima informasi dari rangsangan lingkungan. Persepsi adalah proses pengorganisasian dan penafsiran informasi sensoris sehingga individu memperoleh pengalaman yang bermakna. Keduanya saling berkaitan, tetapi tidak sama. Sensasi berkaitan dengan penerimaan informasi, sedangkan persepsi berkaitan dengan bagaimana informasi tersebut dipahami."
+      },
+      {
+        "slide": 3,
+        "title": "Bagaimana Persepsi Terbentuk?",
+        "text": "Informasi dari lingkungan diterima melalui sistem indra, kemudian diproses oleh sistem saraf. Proses persepsi juga dipengaruhi oleh perhatian, pengalaman sebelumnya, harapan, dan konteks. Sebagai contoh, seseorang yang sedang mencari teman di tempat ramai mungkin lebih cepat memperhatikan wajah yang dikenalnya. Dengan demikian, persepsi bukan sekadar salinan pasif dari lingkungan, melainkan hasil pengolahan informasi."
+      },
+      {
+        "slide": 4,
+        "title": "Menghindari Kesalahan Penafsiran",
+        "text": "Karena persepsi dipengaruhi oleh pengalaman dan konteks, penafsiran pertama seseorang belum tentu sepenuhnya tepat. Ketika menghadapi informasi yang ambigu, penting untuk memisahkan apa yang benar-benar diamati dari kesimpulan yang dibuat. Memeriksa informasi tambahan, mempertimbangkan penjelasan alternatif, dan bertanya secara langsung dapat membantu mengurangi kesalahpahaman. Persepsi membantu manusia memahami lingkungan, tetapi tetap memiliki keterbatasan."
+      }
+    ],
+    "glossary": {
+      "Sensasi": "Proses penerimaan informasi dari rangsangan melalui sistem indra.",
+      "Persepsi": "Proses mengorganisasi dan menafsirkan informasi sensoris.",
+      "Stimulus": "Rangsangan dari lingkungan atau kondisi internal yang dapat diterima oleh organisme.",
+      "Perhatian": "Proses memusatkan sumber daya mental pada informasi atau aktivitas tertentu.",
+      "Konteks": "Keadaan atau informasi yang menyertai suatu peristiwa dan memengaruhi penafsirannya."
+    },
+    "references": [
+      {
+        "title": "OpenStax - Psychology 2e, Chapter 5: Sensation and Perception",
+        "url": "https://openstax.org/books/psychology-2e/pages/5-introduction"
+      }
+    ],
+    "status": "published"
+  },
+
+
+
+
+
+  {
+    "title": "Apa Itu Psikologi Kognitif?",
+    "slug": "pengertian-psikologi-kognitif",
+    "category_slug": "cognitive-psychology",
+    "content": [
+      {
+        "slide": 1,
+        "title": "Pikiran sebagai Pengolah Informasi",
+        "text": "Ketika membaca buku, mengingat nama seseorang, atau menyelesaikan soal matematika, manusia sedang menggunakan berbagai kemampuan mental. Aktivitas tersebut melibatkan proses menerima, mengolah, menyimpan, dan menggunakan informasi. Kemampuan mental inilah yang menjadi perhatian utama psikologi kognitif."
+      },
+      {
+        "slide": 2,
+        "title": "Definisi dan Ruang Lingkup",
+        "text": "Psikologi kognitif adalah cabang psikologi yang mempelajari proses mental manusia dalam memperoleh dan menggunakan pengetahuan. Ruang lingkupnya meliputi perhatian, persepsi, memori, bahasa, penalaran, pemecahan masalah, dan pengambilan keputusan. Kognisi tidak hanya berkaitan dengan aktivitas berpikir yang disadari, tetapi juga mencakup proses mental yang berlangsung secara relatif otomatis."
+      },
+      {
+        "slide": 3,
+        "title": "Bagaimana Proses Kognitif Bekerja?",
+        "text": "Proses kognitif melibatkan beberapa kemampuan yang saling berhubungan. Informasi dari lingkungan dapat diterima melalui sistem indra, dipilih melalui perhatian, kemudian diolah dan disimpan dalam memori. Informasi yang tersimpan dapat digunakan kembali ketika seseorang mengambil keputusan atau menyelesaikan masalah. Proses ini tidak selalu berlangsung secara berurutan karena beberapa aktivitas mental dapat terjadi secara bersamaan."
+      },
+      {
+        "slide": 4,
+        "title": "Penerapan Psikologi Kognitif",
+        "text": "Pemahaman tentang proses kognitif dapat diterapkan dalam kegiatan belajar, perancangan teknologi, pendidikan, dan kehidupan sehari-hari. Misalnya, memahami keterbatasan memori kerja dapat membantu seseorang membagi informasi yang kompleks menjadi bagian lebih kecil. Namun, proses kognitif setiap individu dapat dipengaruhi oleh pengalaman, kondisi, dan karakteristik tugas yang dihadapi."
+      }
+    ],
+    "glossary": {
+      "Kognisi": "Seluruh proses mental yang berkaitan dengan memperoleh, mengolah, menyimpan, dan menggunakan pengetahuan.",
+      "Psikologi kognitif": "Cabang psikologi yang mempelajari proses mental dan aktivitas berpikir manusia.",
+      "Memori": "Kemampuan untuk mengodekan, menyimpan, dan mengambil kembali informasi.",
+      "Perhatian": "Proses memusatkan sumber daya mental pada informasi tertentu.",
+      "Penalaran": "Proses menggunakan informasi atau prinsip untuk menghasilkan kesimpulan."
+    },
+    "references": [
+      {
+        "title": "OpenStax - Psychology 2e, Section 7.1: What Is Cognition?",
+        "url": "https://openstax.org/books/psychology-2e/pages/7-1-what-is-cognition"
+      },
+      {
+        "title": "APA Dictionary of Psychology - Cognition",
+        "url": "https://dictionary.apa.org/cognition"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "title": "Perhatian dan Konsentrasi",
+    "slug": "perhatian-dan-konsentrasi",
+    "category_slug": "cognitive-psychology",
+    "content": [
+      {
+        "slide": 1,
+        "title": "Mengapa Perhatian Mudah Teralihkan?",
+        "text": "Ketika belajar, seseorang mungkin sedang membaca materi tetapi kemudian mengalihkan perhatian karena mendengar suara atau melihat notifikasi. Hal ini menunjukkan bahwa manusia menerima lebih banyak informasi daripada yang dapat diproses secara mendalam pada satu waktu. Perhatian membantu memilih informasi yang dianggap relevan untuk diproses lebih lanjut."
+      },
+      {
+        "slide": 2,
+        "title": "Pengertian Perhatian",
+        "text": "Perhatian adalah proses kognitif yang melibatkan pemilihan dan pemusatan sumber daya mental pada informasi atau aktivitas tertentu. Perhatian selektif memungkinkan seseorang memusatkan perhatian pada satu sumber informasi sambil mengabaikan informasi lain. Konsentrasi merujuk pada kemampuan mempertahankan perhatian terhadap tugas dalam suatu periode. Keduanya berkaitan, tetapi bukan istilah yang sepenuhnya sama."
+      },
+      {
+        "slide": 3,
+        "title": "Faktor yang Memengaruhi Perhatian",
+        "text": "Perhatian dipengaruhi oleh karakteristik stimulus, tujuan individu, motivasi, kondisi lingkungan, dan keadaan tubuh. Suara yang keras atau perubahan visual yang mencolok dapat menarik perhatian secara otomatis. Sebaliknya, tujuan yang jelas dapat membantu seseorang mengarahkan perhatian secara sengaja. Perhatian juga memiliki keterbatasan sehingga mengerjakan beberapa tugas yang membutuhkan pemrosesan mendalam secara bersamaan dapat menurunkan kualitas kinerja."
+      },
+      {
+        "slide": 4,
+        "title": "Menjaga Fokus dalam Aktivitas",
+        "text": "Fokus dapat dibantu dengan menentukan satu tujuan kerja, mengurangi gangguan yang tidak diperlukan, dan membagi tugas besar menjadi bagian yang lebih terkelola. Jeda istirahat juga dapat digunakan untuk mengatur kembali perhatian. Strategi ini bukan jaminan bahwa seseorang tidak akan terdistraksi, tetapi dapat membantu menciptakan kondisi yang lebih mendukung konsentrasi."
+      }
+    ],
+    "glossary": {
+      "Perhatian": "Proses mengarahkan sumber daya mental pada informasi atau aktivitas tertentu.",
+      "Perhatian selektif": "Kemampuan memusatkan perhatian pada informasi tertentu sambil mengabaikan informasi lain.",
+      "Konsentrasi": "Pemusatan dan pemeliharaan perhatian terhadap suatu aktivitas.",
+      "Distraksi": "Gangguan yang mengalihkan perhatian dari aktivitas utama.",
+      "Perhatian terbagi": "Pengalokasian perhatian terhadap lebih dari satu aktivitas atau sumber informasi."
+    },
+    "references": [
+      {
+        "title": "OpenStax - Psychology 2e, Section 4.1: What Is Consciousness?",
+        "url": "https://openstax.org/books/psychology-2e/pages/4-1-what-is-consciousness"
+      },
+      {
+        "title": "APA Dictionary of Psychology - Attention",
+        "url": "https://dictionary.apa.org/attention"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "title": "Memahami Cara Kerja Memori",
+    "slug": "cara-kerja-memori",
+    "category_slug": "cognitive-psychology",
+    "content": [
+      {
+        "slide": 1,
+        "title": "Bagaimana Manusia Mengingat?",
+        "text": "Manusia dapat mengingat nama, pengalaman, informasi pelajaran, dan berbagai peristiwa dalam kehidupannya. Kemampuan tersebut memungkinkan pengalaman sebelumnya digunakan untuk memahami situasi saat ini. Namun, memori bukanlah rekaman sempurna yang menyimpan seluruh pengalaman secara utuh. Informasi perlu melalui proses tertentu agar dapat diingat dan digunakan kembali."
+      },
+      {
+        "slide": 2,
+        "title": "Tiga Proses Utama Memori",
+        "text": "Memori umumnya dijelaskan melalui tiga proses utama. Encoding atau pengodean merupakan proses mengubah informasi menjadi bentuk yang dapat diproses oleh sistem memori. Storage atau penyimpanan berkaitan dengan mempertahankan informasi dari waktu ke waktu. Retrieval atau pengambilan kembali adalah proses mengakses informasi yang sebelumnya telah disimpan. Ketiga proses tersebut saling berkaitan dan dapat mengalami kegagalan."
+      },
+      {
+        "slide": 3,
+        "title": "Jenis Penyimpanan Memori",
+        "text": "Model klasik memori membedakan memori sensoris, memori jangka pendek atau memori kerja, dan memori jangka panjang. Memori sensoris mempertahankan informasi indrawi dalam waktu sangat singkat. Memori kerja digunakan untuk mempertahankan dan mengolah informasi yang sedang dibutuhkan. Memori jangka panjang menyimpan informasi dalam rentang waktu yang lebih lama dan memiliki kapasitas yang sangat besar. Model ini merupakan kerangka penjelasan, bukan gambaran sederhana bahwa semua informasi selalu melewati tahapan yang sama."
+      },
+      {
+        "slide": 4,
+        "title": "Membantu Informasi Bertahan dalam Memori",
+        "text": "Pemahaman terhadap materi dapat diperkuat melalui pengulangan yang bermakna, pengaitan informasi baru dengan pengetahuan sebelumnya, dan latihan mengambil kembali informasi tanpa melihat catatan. Mengelompokkan informasi ke dalam konsep yang terstruktur juga dapat membantu proses pengingatan. Keberhasilan mengingat dipengaruhi oleh cara informasi dipelajari, kondisi saat pengambilan kembali, dan karakteristik individu."
+      }
+    ],
+    "glossary": {
+      "Encoding": "Proses mengubah informasi menjadi representasi yang dapat diproses oleh sistem memori.",
+      "Storage": "Proses mempertahankan informasi dalam sistem memori.",
+      "Retrieval": "Proses mengambil kembali informasi yang telah disimpan.",
+      "Memori sensoris": "Penyimpanan sementara informasi yang diterima melalui indra.",
+      "Memori kerja": "Sistem yang mempertahankan sekaligus mengolah informasi untuk kebutuhan saat ini.",
+      "Memori jangka panjang": "Sistem penyimpanan informasi dalam rentang waktu yang relatif lama."
+    },
+    "references": [
+      {
+        "title": "OpenStax - Psychology 2e, Section 8.1: How Memory Functions",
+        "url": "https://openstax.org/books/psychology-2e/pages/8-1-how-memory-functions"
+      },
+      {
+        "title": "OpenStax - Psychology 2e, Chapter 8: Memory",
+        "url": "https://openstax.org/books/psychology-2e/pages/8-introduction"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "title": "Mengapa Manusia Bisa Lupa?",
+    "slug": "mengapa-manusia-lupa",
+    "category_slug": "cognitive-psychology",
+    "content": [
+      {
+        "slide": 1,
+        "title": "Fenomena Lupa dalam Kehidupan",
+        "text": "Seseorang mungkin pernah mempelajari suatu materi, tetapi kesulitan mengingatnya ketika dibutuhkan. Pada kesempatan lain, informasi yang terasa sulit diingat dapat muncul kembali setelah memperoleh petunjuk tertentu. Fenomena ini menunjukkan bahwa lupa tidak selalu berarti informasi telah hilang sepenuhnya. Kesulitan mengingat dapat berkaitan dengan berbagai proses dalam sistem memori."
+      },
+      {
+        "slide": 2,
+        "title": "Pengertian dan Penyebab Lupa",
+        "text": "Lupa adalah kegagalan atau kesulitan dalam mengakses informasi yang sebelumnya pernah dipelajari atau disimpan. Salah satu penjelasannya adalah kegagalan pengodean, ketika informasi sejak awal tidak diproses secara memadai. Lupa juga dapat berkaitan dengan peluruhan jejak memori, gangguan dari informasi lain, atau tidak tersedianya petunjuk pengambilan kembali yang sesuai."
+      },
+      {
+        "slide": 3,
+        "title": "Interferensi dan Kegagalan Pengambilan",
+        "text": "Interferensi terjadi ketika informasi lain mengganggu proses mengingat. Interferensi proaktif terjadi ketika informasi lama menghambat pengingatan informasi baru. Interferensi retroaktif terjadi ketika informasi baru mengganggu pengingatan informasi sebelumnya. Selain itu, seseorang dapat mengalami kegagalan retrieval ketika informasi yang tersimpan sulit diakses tanpa petunjuk yang tepat. Dengan demikian, lupa dapat terjadi meskipun informasi belum tentu hilang dari memori."
+      },
+      {
+        "slide": 4,
+        "title": "Memahami dan Mengurangi Kesulitan Mengingat",
+        "text": "Strategi belajar yang dapat membantu antara lain melakukan latihan mengingat kembali, mengulang materi secara berkala, menghubungkan konsep, dan menggunakan petunjuk yang bermakna. Memahami materi secara mendalam juga lebih bermanfaat daripada hanya membaca ulang secara pasif. Meski demikian, tidak semua lupa dapat dicegah dan kemampuan mengingat dapat berubah sesuai kondisi, usia, pengalaman, serta keadaan individu."
+      }
+    ],
+    "glossary": {
+      "Lupa": "Kesulitan atau kegagalan mengakses informasi yang pernah dipelajari.",
+      "Interferensi": "Gangguan dari informasi lain terhadap proses mengingat.",
+      "Interferensi proaktif": "Gangguan informasi lama terhadap pengingatan informasi baru.",
+      "Interferensi retroaktif": "Gangguan informasi baru terhadap pengingatan informasi lama.",
+      "Retrieval failure": "Kegagalan mengakses informasi yang sebelumnya telah disimpan.",
+      "Petunjuk pengambilan": "Informasi yang membantu seseorang mengakses kembali memori."
+    },
+    "references": [
+      {
+        "title": "OpenStax - Psychology 2e, Section 8.3: Problems with Memory",
+        "url": "https://openstax.org/books/psychology-2e/pages/8-3-problems-with-memory"
+      },
+      {
+        "title": "OpenStax - Psychology 2e, Section 8.4: Ways to Enhance Memory",
+        "url": "https://openstax.org/books/psychology-2e/pages/8-4-ways-to-enhance-memory"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "title": "Berpikir dan Pemecahan Masalah",
+    "slug": "berpikir-dan-pemecahan-masalah",
+    "category_slug": "cognitive-psychology",
+    "content": [
+      {
+        "slide": 1,
+        "title": "Berpikir untuk Menyelesaikan Masalah",
+        "text": "Ketika menghadapi soal yang belum pernah ditemui, seseorang perlu memahami informasi, menentukan pendekatan, dan mengevaluasi hasil. Proses tersebut melibatkan kemampuan berpikir dan pemecahan masalah. Manusia tidak hanya bereaksi terhadap informasi, tetapi juga dapat menggabungkan pengetahuan sebelumnya untuk menghasilkan solusi terhadap situasi baru."
+      },
+      {
+        "slide": 2,
+        "title": "Pengertian Berpikir dan Pemecahan Masalah",
+        "text": "Berpikir merupakan aktivitas mental yang melibatkan pengolahan informasi, pembentukan konsep, penalaran, dan penilaian. Pemecahan masalah adalah proses menemukan cara untuk mencapai tujuan ketika terdapat hambatan atau kesenjangan antara keadaan saat ini dan keadaan yang diinginkan. Proses ini biasanya melibatkan identifikasi masalah, penyusunan strategi, pelaksanaan, dan evaluasi."
+      },
+      {
+        "slide": 3,
+        "title": "Strategi dalam Menyelesaikan Masalah",
+        "text": "Salah satu strategi adalah algoritma, yaitu prosedur sistematis yang apabila diterapkan dengan benar dapat menghasilkan solusi sesuai aturan masalah. Strategi lain adalah heuristik, yaitu pendekatan praktis yang dapat mempercepat pencarian solusi, tetapi tidak selalu menghasilkan jawaban tepat. Pengalaman, pengetahuan, dan cara seseorang merepresentasikan masalah dapat memengaruhi strategi yang dipilih."
+      },
+      {
+        "slide": 4,
+        "title": "Mengembangkan Kemampuan Pemecahan Masalah",
+        "text": "Kemampuan pemecahan masalah dapat dilatih dengan mendefinisikan persoalan secara jelas, memisahkan fakta dari asumsi, mempertimbangkan beberapa alternatif, dan menguji solusi berdasarkan bukti. Setelah memperoleh hasil, evaluasi proses yang digunakan untuk mengetahui bagian yang efektif dan bagian yang perlu diperbaiki. Kesalahan dalam proses penyelesaian dapat menjadi sumber informasi untuk memperbaiki strategi berikutnya."
+      }
+    ],
+    "glossary": {
+      "Berpikir": "Aktivitas mental untuk mengolah informasi, membentuk konsep, dan menghasilkan penilaian.",
+      "Pemecahan masalah": "Proses mencari solusi untuk mengatasi hambatan dalam mencapai tujuan.",
+      "Algoritma": "Prosedur sistematis yang mengikuti langkah tertentu untuk menyelesaikan masalah.",
+      "Heuristik": "Strategi praktis yang menyederhanakan pencarian solusi, tetapi tidak selalu menjamin ketepatan.",
+      "Penalaran": "Penggunaan informasi atau prinsip untuk menghasilkan kesimpulan."
+    },
+    "references": [
+      {
+        "title": "OpenStax - Psychology 2e, Section 7.3: Problem Solving",
+        "url": "https://openstax.org/books/psychology-2e/pages/7-3-problem-solving"
+      },
+      {
+        "title": "OpenStax - Psychology 2e, Section 7.1: What Is Cognition?",
+        "url": "https://openstax.org/books/psychology-2e/pages/7-1-what-is-cognition"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "title": "Bias Kognitif dalam Pengambilan Keputusan",
+    "slug": "cognitive-bias",
+    "category_slug": "cognitive-psychology",
+    "content": [
+      {
+        "slide": 1,
+        "title": "Ketika Penilaian Tidak Sepenuhnya Objektif",
+        "text": "Ketika menilai suatu informasi, manusia sering menggunakan pengalaman dan pola pikir yang sudah terbentuk. Cara ini dapat membantu mengambil keputusan dengan cepat, tetapi terkadang menghasilkan penilaian yang menyimpang secara sistematis. Contohnya, seseorang mungkin lebih mudah mempercayai informasi yang mendukung pendapatnya dan mengabaikan informasi yang bertentangan."
+      },
+      {
+        "slide": 2,
+        "title": "Pengertian Bias Kognitif",
+        "text": "Bias kognitif adalah kecenderungan sistematis dalam proses berpikir dan penilaian yang dapat memengaruhi cara seseorang memproses informasi serta mengambil keputusan. Bias dapat muncul karena keterbatasan perhatian, memori, pengetahuan, dan penggunaan strategi mental yang sederhana. Bias bukan berarti seseorang selalu tidak rasional, melainkan menunjukkan bahwa penilaian manusia memiliki keterbatasan."
+      },
+      {
+        "slide": 3,
+        "title": "Contoh Bias dalam Kehidupan",
+        "text": "Confirmation bias adalah kecenderungan mencari atau lebih memperhatikan informasi yang mendukung keyakinan yang sudah dimiliki. Availability heuristic terjadi ketika seseorang menilai kemungkinan suatu kejadian berdasarkan kemudahan mengingat contoh yang relevan. Anchoring effect terjadi ketika penilaian terlalu dipengaruhi oleh informasi awal yang diterima. Ketiganya dapat memengaruhi keputusan, terutama ketika informasi terbatas atau waktu untuk menilai suatu keadaan sangat singkat."
+      },
+      {
+        "slide": 4,
+        "title": "Membuat Keputusan Lebih Terukur",
+        "text": "Kesadaran terhadap bias dapat membantu seseorang mengevaluasi proses berpikirnya. Sebelum mengambil keputusan, periksa bukti yang mendukung maupun yang bertentangan dengan pendapat awal. Pertimbangkan alternatif, cari informasi dari sumber yang dapat dipercaya, dan hindari membuat kesimpulan hanya berdasarkan satu contoh yang mudah diingat. Strategi tersebut tidak menghilangkan seluruh bias, tetapi dapat membantu meningkatkan kualitas penilaian."
+      }
+    ],
+    "glossary": {
+      "Bias kognitif": "Kecenderungan sistematis dalam pemrosesan informasi dan penilaian.",
+      "Confirmation bias": "Kecenderungan lebih memperhatikan atau mencari informasi yang mendukung keyakinan awal.",
+      "Availability heuristic": "Strategi penilaian berdasarkan kemudahan mengingat contoh atau peristiwa.",
+      "Anchoring effect": "Kecenderungan penilaian dipengaruhi secara kuat oleh informasi awal.",
+      "Heuristik": "Strategi mental praktis untuk menyederhanakan penilaian atau pengambilan keputusan."
+    },
+    "references": [
+      {
+        "title": "Tversky, A. & Kahneman, D. (1974). Judgment under Uncertainty: Heuristics and Biases. Science.",
+        "url": "https://doi.org/10.1126/science.185.4157.1124"
+      },
+      {
+        "title": "OpenStax - Psychology 2e, Section 7.3: Problem Solving",
+        "url": "https://openstax.org/books/psychology-2e/pages/7-3-problem-solving"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "title": "Bahasa dan Proses Berpikir",
+    "slug": "bahasa-dan-proses-berpikir",
+    "category_slug": "cognitive-psychology",
+    "content": [
+      {
+        "slide": 1,
+        "title": "Bahasa sebagai Alat Berpikir",
+        "text": "Manusia menggunakan bahasa untuk menyampaikan gagasan, memahami informasi, dan berinteraksi dengan orang lain. Bahasa juga dapat membantu seseorang mengelompokkan pengalaman, menyusun pemikiran, dan merencanakan tindakan. Hubungan antara bahasa dan pikiran menjadi salah satu topik penting dalam psikologi kognitif."
+      },
+      {
+        "slide": 2,
+        "title": "Pengertian dan Struktur Bahasa",
+        "text": "Bahasa merupakan sistem komunikasi yang menggunakan simbol dan aturan untuk menyampaikan makna. Sistem ini mencakup fonem, yaitu unit bunyi terkecil yang dapat membedakan makna; morfem, yaitu unit bahasa terkecil yang memiliki makna; sintaksis, yaitu aturan penyusunan kata; serta semantik, yaitu kajian tentang makna. Unsur-unsur tersebut bekerja bersama sehingga manusia dapat menghasilkan dan memahami kalimat."
+      },
+      {
+        "slide": 3,
+        "title": "Hubungan Bahasa dan Pikiran",
+        "text": "Bahasa dapat memengaruhi cara seseorang mengelompokkan dan mengungkapkan pengalaman. Kata-kata menyediakan kategori yang membantu manusia mengorganisasi informasi. Namun, hubungan bahasa dan pikiran tidak berarti bahwa manusia hanya dapat memikirkan sesuatu yang memiliki kata khusus. Manusia juga dapat menggunakan gambaran mental, pengalaman sensoris, dan bentuk representasi lain ketika berpikir."
+      },
+      {
+        "slide": 4,
+        "title": "Peran Bahasa dalam Kehidupan",
+        "text": "Kemampuan bahasa mendukung pembelajaran, komunikasi, pembentukan hubungan sosial, dan penyampaian pengetahuan antargenerasi. Penggunaan bahasa yang jelas dapat membantu mengurangi kesalahpahaman, terutama ketika menjelaskan gagasan yang kompleks. Memahami struktur bahasa dan pengaruhnya terhadap pemikiran juga membantu seseorang menyadari bahwa pilihan kata dapat memengaruhi cara suatu informasi disampaikan dan dipahami."
+      }
+    ],
+    "glossary": {
+      "Bahasa": "Sistem komunikasi yang menggunakan simbol dan aturan untuk menyampaikan makna.",
+      "Fonem": "Unit bunyi terkecil yang dapat membedakan makna dalam suatu bahasa.",
+      "Morfem": "Unit bahasa terkecil yang memiliki makna atau fungsi gramatikal.",
+      "Sintaksis": "Aturan yang mengatur penyusunan kata menjadi frasa dan kalimat.",
+      "Semantik": "Kajian mengenai makna dalam bahasa.",
+      "Representasi mental": "Bentuk internal yang digunakan pikiran untuk mewakili informasi atau pengalaman."
+    },
+    "references": [
+      {
+        "title": "OpenStax - Psychology 2e, Section 7.2: Language",
+        "url": "https://openstax.org/books/psychology-2e/pages/7-2-language"
+      },
+      {
+        "title": "OpenStax - Psychology 2e, Chapter 7: Thinking and Intelligence",
+        "url": "https://openstax.org/books/psychology-2e/pages/7-introduction"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "title": "Kecerdasan dan Kemampuan Kognitif",
+    "slug": "kecerdasan-dan-kemampuan-kognitif",
+    "category_slug": "cognitive-psychology",
+    "content": [
+      {
+        "slide": 1,
+        "title": "Memahami Perbedaan Kemampuan Manusia",
+        "text": "Setiap orang dapat menunjukkan kemampuan yang berbeda dalam memahami informasi, memecahkan masalah, mempelajari keterampilan, atau menyesuaikan diri dengan situasi baru. Perbedaan tersebut menimbulkan pertanyaan mengenai apa yang dimaksud dengan kecerdasan dan bagaimana kemampuan kognitif dapat dipahami serta diukur."
+      },
+      {
+        "slide": 2,
+        "title": "Pengertian Kecerdasan",
+        "text": "Kecerdasan merupakan konsep yang digunakan untuk menjelaskan kemampuan dalam belajar dari pengalaman, memahami informasi, menggunakan pengetahuan, bernalar, dan beradaptasi terhadap tuntutan lingkungan. Tidak terdapat satu definisi yang diterima secara mutlak oleh seluruh pendekatan psikologi. Karena itu, berbagai teori mencoba menjelaskan struktur dan aspek kecerdasan dari sudut pandang yang berbeda."
+      },
+      {
+        "slide": 3,
+        "title": "Teori dan Pengukuran Kecerdasan",
+        "text": "Beberapa pendekatan menjelaskan kecerdasan sebagai kemampuan umum yang berkontribusi terhadap berbagai tugas kognitif, sedangkan pendekatan lain menekankan adanya kemampuan yang lebih beragam. Tes kecerdasan dirancang untuk mengukur aspek kemampuan tertentu melalui prosedur terstandar. Hasil tes perlu ditafsirkan sesuai tujuan, kualitas alat ukur, dan konteks individu. Skor tes tidak menggambarkan seluruh potensi, kepribadian, kreativitas, atau nilai seseorang."
+      },
+      {
+        "slide": 4,
+        "title": "Memahami Kecerdasan secara Seimbang",
+        "text": "Kemampuan kognitif dipengaruhi oleh interaksi faktor biologis, pengalaman, pendidikan, dan lingkungan. Hasil pengukuran kecerdasan dapat memberikan informasi mengenai kemampuan tertentu, tetapi tidak seharusnya menjadi satu-satunya dasar untuk menilai seseorang. Memahami kecerdasan secara seimbang berarti mengakui adanya variasi kemampuan, keterbatasan pengukuran, serta kemungkinan perkembangan melalui pengalaman dan pembelajaran."
+      }
+    ],
+    "glossary": {
+      "Kecerdasan": "Konsep yang mencakup kemampuan belajar, bernalar, menggunakan pengetahuan, dan beradaptasi.",
+      "Kemampuan kognitif": "Kemampuan mental yang terlibat dalam perhatian, memori, bahasa, penalaran, dan pemecahan masalah.",
+      "Faktor g": "Konsep faktor kecerdasan umum yang digunakan dalam sejumlah teori psikometri.",
+      "Tes kecerdasan": "Instrumen terstandar untuk mengukur aspek kemampuan intelektual tertentu.",
+      "Psikometri": "Bidang yang mempelajari teori dan teknik pengukuran karakteristik psikologis."
+    },
+    "references": [
+      {
+        "title": "OpenStax - Psychology 2e, Section 7.4: What Are Intelligence and Creativity?",
+        "url": "https://openstax.org/books/psychology-2e/pages/7-4-what-are-intelligence-and-creativity"
+      },
+      {
+        "title": "OpenStax - Psychology 2e, Section 7.5: Measures of Intelligence",
+        "url": "https://openstax.org/books/psychology-2e/pages/7-5-measures-of-intelligence"
+      },
+      {
+        "title": "OpenStax - Psychology 2e, Section 7.6: The Source of Intelligence",
+        "url": "https://openstax.org/books/psychology-2e/pages/7-6-the-source-of-intelligence"
+      }
+    ],
+    "status": "published"
+  },
+
+
+
+
+
+  {
+    "title": "Pengantar Psikologi Sosial",
+    "slug": "pengantar-psikologi-sosial",
+    "category_slug": "social-psychology",
+    "content": [
+      {
+        "slide": 1,
+        "title": "Apa Itu Psikologi Sosial?",
+        "text": "Psikologi sosial merupakan cabang psikologi yang mempelajari bagaimana pikiran, perasaan, dan perilaku seseorang dipengaruhi oleh kehadiran orang lain. Pengaruh tersebut dapat terjadi secara langsung maupun tidak langsung melalui lingkungan sosial."
+      },
+      {
+        "slide": 2,
+        "title": "Pengaruh Lingkungan Sosial",
+        "text": "Perilaku manusia tidak terbentuk secara terpisah dari lingkungan. Norma, budaya, kelompok, dan hubungan interpersonal dapat memengaruhi cara seseorang berpikir serta mengambil keputusan."
+      },
+      {
+        "slide": 3,
+        "title": "Contoh dalam Kehidupan",
+        "text": "Seorang siswa mungkin mulai tertarik pada kegiatan tertentu karena teman-temannya memiliki minat yang sama. Keputusan tersebut dapat dipengaruhi oleh keinginan untuk berinteraksi sekaligus preferensi pribadinya."
+      },
+      {
+        "slide": 4,
+        "title": "Kesimpulan",
+        "text": "Psikologi sosial membantu menjelaskan hubungan antara individu dan lingkungan sosialnya. Perilaku seseorang perlu dipahami dengan mempertimbangkan karakteristik pribadi serta situasi tempat perilaku tersebut muncul."
+      }
+    ],
+    "glossary": {
+      "Norma sosial": "Aturan atau harapan bersama yang mengarahkan perilaku anggota masyarakat.",
+      "Pengaruh sosial": "Perubahan pikiran, perasaan, atau perilaku akibat kehadiran maupun tindakan orang lain."
+    },
+    "references": [
+      {
+        "title": "OpenStax Psychology 2e - Social Psychology",
+        "url": "https://openstax.org/books/psychology-2e/pages/12-introduction"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "title": "Pengaruh Sosial dan Konformitas",
+    "slug": "pengaruh-sosial-dan-konformitas",
+    "category_slug": "social-psychology",
+    "content": [
+      {
+        "slide": 1,
+        "title": "Memahami Konformitas",
+        "text": "Konformitas adalah perubahan perilaku atau pendapat seseorang agar sesuai dengan kelompok atau norma sosial. Fenomena ini menunjukkan bahwa keputusan individu dapat dipengaruhi oleh lingkungan kelompok."
+      },
+      {
+        "slide": 2,
+        "title": "Dua Bentuk Pengaruh",
+        "text": "Pengaruh normatif terjadi ketika seseorang menyesuaikan diri agar diterima atau tidak ditolak kelompok. Pengaruh informasional terjadi ketika seseorang mengikuti kelompok karena menganggap orang lain memiliki informasi yang lebih tepat."
+      },
+      {
+        "slide": 3,
+        "title": "Contoh dalam Kehidupan",
+        "text": "Dalam diskusi kelas, seorang siswa mungkin menyetujui jawaban mayoritas karena tidak ingin berbeda pendapat. Pada situasi lain, ia dapat mengikuti jawaban teman karena merasa teman tersebut lebih memahami materi."
+      },
+      {
+        "slide": 4,
+        "title": "Kesimpulan",
+        "text": "Konformitas merupakan bagian dari interaksi sosial yang dapat membantu koordinasi kelompok, tetapi juga dapat memengaruhi kebebasan penilaian individu. Memeriksa bukti dan alasan pribadi membantu seseorang mengambil keputusan secara lebih mandiri."
+      }
+    ],
+    "glossary": {
+      "Konformitas": "Penyesuaian perilaku atau pendapat terhadap tekanan atau norma kelompok.",
+      "Pengaruh normatif": "Pengaruh sosial yang muncul karena keinginan memperoleh penerimaan kelompok.",
+      "Pengaruh informasional": "Pengaruh sosial yang muncul karena seseorang menganggap kelompok memiliki informasi yang benar."
+    },
+    "references": [
+      {
+        "title": "OpenStax Psychology 2e - Social Psychology",
+        "url": "https://openstax.org/books/psychology-2e/pages/12-introduction"
+      },
+      {
+        "title": "Asch, S. E. (1955). Opinions and Social Pressure",
+        "url": "https://doi.org/10.1037/0003-066X.10.9.561"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "title": "Kepatuhan terhadap Otoritas",
+    "slug": "kepatuhan-terhadap-otoritas",
+    "category_slug": "social-psychology",
+    "content": [
+      {
+        "slide": 1,
+        "title": "Apa Itu Kepatuhan?",
+        "text": "Kepatuhan adalah perubahan perilaku yang terjadi ketika seseorang mengikuti instruksi atau perintah dari pihak yang dipandang memiliki wewenang. Fenomena ini merupakan salah satu bentuk pengaruh sosial."
+      },
+      {
+        "slide": 2,
+        "title": "Faktor yang Memengaruhi",
+        "text": "Kepatuhan dapat dipengaruhi oleh legitimasi otoritas, norma sosial, tanggung jawab yang dirasakan, hubungan dengan pemberi perintah, dan situasi ketika instruksi diberikan."
+      },
+      {
+        "slide": 3,
+        "title": "Contoh dalam Kehidupan",
+        "text": "Siswa mengikuti peraturan sekolah karena memahami tujuan aturan tersebut dan mengakui kewenangan pihak sekolah. Namun, mengikuti instruksi tidak selalu berarti seseorang menyetujui seluruh isi instruksi tersebut."
+      },
+      {
+        "slide": 4,
+        "title": "Kesimpulan",
+        "text": "Kepatuhan dapat membantu menjaga keteraturan sosial, tetapi otoritas tidak selalu benar dalam setiap keadaan. Instruksi tetap perlu dinilai berdasarkan etika, keselamatan, dan aturan yang berlaku."
+      }
+    ],
+    "glossary": {
+      "Kepatuhan": "Perilaku mengikuti instruksi atau perintah dari pihak yang memiliki wewenang.",
+      "Otoritas": "Kewenangan yang diakui untuk memberikan arahan atau menetapkan aturan.",
+      "Legitimasi": "Pengakuan bahwa suatu kewenangan atau kekuasaan dianggap sah."
+    },
+    "references": [
+      {
+        "title": "OpenStax Psychology 2e - Social Psychology",
+        "url": "https://openstax.org/books/psychology-2e/pages/12-introduction"
+      },
+      {
+        "title": "Milgram, S. (1963). Behavioral Study of Obedience",
+        "url": "https://doi.org/10.1037/h0040525"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "title": "Identitas Sosial dan Keanggotaan Kelompok",
+    "slug": "identitas-sosial",
+    "category_slug": "social-psychology",
+    "content": [
+      {
+        "slide": 1,
+        "title": "Memahami Identitas Sosial",
+        "text": "Identitas sosial merupakan bagian dari konsep diri yang terbentuk melalui keanggotaan seseorang dalam kelompok sosial. Kelompok tersebut dapat berupa keluarga, sekolah, komunitas, maupun organisasi."
+      },
+      {
+        "slide": 2,
+        "title": "Proses Pembentukan Identitas",
+        "text": "Identitas sosial berkembang melalui proses kategorisasi, identifikasi, dan perbandingan sosial. Seseorang mengenali kelompoknya, merasa menjadi bagian darinya, lalu membandingkannya dengan kelompok lain."
+      },
+      {
+        "slide": 3,
+        "title": "Contoh dalam Kehidupan",
+        "text": "Seorang siswa dapat merasa bangga menjadi anggota organisasi sekolah. Keanggotaan tersebut memberikan rasa memiliki dan membentuk sebagian cara siswa memahami dirinya."
+      },
+      {
+        "slide": 4,
+        "title": "Kesimpulan",
+        "text": "Identitas sosial membantu manusia membangun rasa memiliki dan memahami posisinya dalam masyarakat. Namun, identitas kelompok sebaiknya tidak menjadi alasan untuk merendahkan kelompok lain."
+      }
+    ],
+    "glossary": {
+      "Identitas sosial": "Bagian dari konsep diri yang berasal dari keanggotaan dalam kelompok sosial.",
+      "Kategorisasi sosial": "Proses mengelompokkan individu atau objek berdasarkan karakteristik tertentu.",
+      "In-group": "Kelompok yang dianggap sebagai kelompok sendiri oleh seseorang."
+    },
+    "references": [
+      {
+        "title": "Tajfel, H., & Turner, J. C. - An Integrative Theory of Intergroup Conflict",
+        "url": "https://doi.org/10.1007/978-94-009-0567-3_5"
+      },
+      {
+        "title": "OpenStax Psychology 2e - Social Psychology",
+        "url": "https://openstax.org/books/psychology-2e/pages/12-introduction"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "title": "Prasangka, Stereotip, dan Diskriminasi",
+    "slug": "prasangka-stereotip-diskriminasi",
+    "category_slug": "social-psychology",
+    "content": [
+      {
+        "slide": 1,
+        "title": "Tiga Konsep yang Berbeda",
+        "text": "Stereotip, prasangka, dan diskriminasi merupakan konsep yang berkaitan dengan penilaian terhadap kelompok sosial. Meskipun sering digunakan bersamaan, ketiganya memiliki pengertian yang berbeda."
+      },
+      {
+        "slide": 2,
+        "title": "Perbedaan Makna",
+        "text": "Stereotip merupakan keyakinan atau generalisasi mengenai suatu kelompok. Prasangka merupakan sikap atau evaluasi terhadap anggota kelompok. Diskriminasi merupakan perlakuan berbeda berdasarkan keanggotaan kelompok."
+      },
+      {
+        "slide": 3,
+        "title": "Contoh dalam Kehidupan",
+        "text": "Menganggap seluruh anggota kelompok tertentu memiliki sifat yang sama merupakan stereotip. Memiliki penilaian negatif terhadap kelompok tersebut merupakan prasangka. Menolak memberikan kesempatan hanya karena identitas kelompok merupakan diskriminasi."
+      },
+      {
+        "slide": 4,
+        "title": "Kesimpulan",
+        "text": "Ketiga fenomena tersebut dapat merugikan hubungan sosial dan menciptakan ketidakadilan. Menilai seseorang berdasarkan informasi individual, bukan generalisasi kelompok, merupakan langkah penting untuk mengurangi prasangka."
+      }
+    ],
+    "glossary": {
+      "Stereotip": "Keyakinan atau generalisasi mengenai karakteristik anggota suatu kelompok.",
+      "Prasangka": "Sikap atau evaluasi terhadap seseorang berdasarkan keanggotaan kelompoknya.",
+      "Diskriminasi": "Perlakuan berbeda terhadap individu berdasarkan kategori atau keanggotaan kelompok."
+    },
+    "references": [
+      {
+        "title": "OpenStax Psychology 2e - Social Psychology",
+        "url": "https://openstax.org/books/psychology-2e/pages/12-introduction"
+      },
+      {
+        "title": "American Psychological Association Dictionary of Psychology",
+        "url": "https://dictionary.apa.org/"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "title": "Perbandingan Sosial: Mengapa Kita Membandingkan Diri?",
+    "slug": "social-comparison-theory",
+    "category_slug": "social-psychology",
+    "content": [
+      {
+        "slide": 1,
+        "title": "Apa Itu Perbandingan Sosial?",
+        "text": "Perbandingan sosial merupakan proses ketika seseorang menilai kemampuan, pendapat, atau pencapaiannya dengan membandingkannya dengan orang lain. Proses ini dapat membantu seseorang memahami posisinya dalam lingkungan sosial."
+      },
+      {
+        "slide": 2,
+        "title": "Jenis Perbandingan Sosial",
+        "text": "Perbandingan ke atas terjadi ketika seseorang membandingkan dirinya dengan individu yang dianggap lebih unggul. Perbandingan ke bawah terjadi ketika seseorang membandingkan dirinya dengan individu yang dianggap memiliki kondisi kurang menguntungkan."
+      },
+      {
+        "slide": 3,
+        "title": "Dampak terhadap Individu",
+        "text": "Melihat pencapaian orang lain dapat memberikan inspirasi dan informasi untuk berkembang. Namun, perbandingan yang berlebihan juga dapat memunculkan ketidakpuasan, terutama ketika seseorang hanya memperhatikan hasil akhir tanpa mempertimbangkan perbedaan situasi."
+      },
+      {
+        "slide": 4,
+        "title": "Kesimpulan",
+        "text": "Perbandingan sosial merupakan bagian dari cara manusia mengevaluasi dirinya. Gunakan informasi dari orang lain sebagai bahan pembelajaran, tetapi tetap pertimbangkan perkembangan, kemampuan, dan kondisi pribadi."
+      }
+    ],
+    "glossary": {
+      "Perbandingan sosial": "Proses menilai diri dengan membandingkan kemampuan atau pendapat dengan orang lain.",
+      "Perbandingan ke atas": "Perbandingan dengan individu yang dipersepsikan memiliki kemampuan atau pencapaian lebih tinggi.",
+      "Perbandingan ke bawah": "Perbandingan dengan individu yang dipersepsikan memiliki kondisi kurang menguntungkan."
+    },
+    "references": [
+      {
+        "title": "Festinger, L. (1954). A Theory of Social Comparison Processes",
+        "url": "https://doi.org/10.1177/001872675400700202"
+      },
+      {
+        "title": "OpenStax Psychology 2e - Social Psychology",
+        "url": "https://openstax.org/books/psychology-2e/pages/12-introduction"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "title": "Atribusi: Cara Kita Menjelaskan Perilaku",
+    "slug": "teori-atribusi",
+    "category_slug": "social-psychology",
+    "content": [
+      {
+        "slide": 1,
+        "title": "Memahami Atribusi",
+        "text": "Atribusi merupakan proses ketika seseorang menyimpulkan penyebab suatu perilaku atau peristiwa. Proses ini membantu manusia memahami mengapa sesuatu terjadi dan bagaimana seseorang bertindak."
+      },
+      {
+        "slide": 2,
+        "title": "Atribusi Internal dan Eksternal",
+        "text": "Atribusi internal menjelaskan perilaku berdasarkan faktor pribadi, seperti kemampuan atau karakteristik individu. Atribusi eksternal menjelaskan perilaku berdasarkan keadaan, situasi, atau faktor lingkungan."
+      },
+      {
+        "slide": 3,
+        "title": "Contoh dalam Kehidupan",
+        "text": "Ketika seorang siswa terlambat, orang lain mungkin langsung menganggapnya tidak disiplin. Padahal, keterlambatan tersebut bisa disebabkan oleh kemacetan atau kendala transportasi."
+      },
+      {
+        "slide": 4,
+        "title": "Kesimpulan",
+        "text": "Atribusi memengaruhi cara manusia menilai orang lain dan memahami peristiwa. Mempertimbangkan faktor pribadi sekaligus situasional dapat membantu mengurangi kesimpulan yang terlalu cepat."
+      }
+    ],
+    "glossary": {
+      "Atribusi": "Proses menyimpulkan penyebab perilaku atau peristiwa.",
+      "Atribusi internal": "Penjelasan perilaku yang menekankan faktor pribadi atau karakteristik individu.",
+      "Atribusi eksternal": "Penjelasan perilaku yang menekankan faktor situasi atau lingkungan."
+    },
+    "references": [
+      {
+        "title": "Heider, F. (1958). The Psychology of Interpersonal Relations",
+        "url": "https://doi.org/10.1037/10628-000"
+      },
+      {
+        "title": "OpenStax Psychology 2e - Social Psychology",
+        "url": "https://openstax.org/books/psychology-2e/pages/12-introduction"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "title": "Ketertarikan Interpersonal dan Hubungan Sosial",
+    "slug": "ketertarikan-interpersonal",
+    "category_slug": "social-psychology",
+    "content": [
+      {
+        "slide": 1,
+        "title": "Apa Itu Ketertarikan Interpersonal?",
+        "text": "Ketertarikan interpersonal merupakan kecenderungan seseorang untuk menyukai, mendekati, atau membangun hubungan dengan individu lain. Ketertarikan ini dapat menjadi dasar terbentuknya pertemanan dan hubungan sosial."
+      },
+      {
+        "slide": 2,
+        "title": "Faktor yang Memengaruhi",
+        "text": "Kedekatan geografis, kesamaan minat, interaksi berulang, rasa saling menghargai, dan pengalaman positif dapat memengaruhi terbentuknya ketertarikan interpersonal."
+      },
+      {
+        "slide": 3,
+        "title": "Hubungan yang Berkembang",
+        "text": "Dua orang yang sering bekerja bersama dapat menjadi lebih akrab karena memiliki kesempatan untuk berkomunikasi dan mengenal satu sama lain. Hubungan tersebut berkembang melalui interaksi yang saling menghormati."
+      },
+      {
+        "slide": 4,
+        "title": "Kesimpulan",
+        "text": "Hubungan sosial terbentuk melalui berbagai faktor dan tidak selalu berkembang dengan cara yang sama. Komunikasi, rasa hormat, batas pribadi, dan kesediaan kedua pihak merupakan unsur penting dalam hubungan yang sehat."
+      }
+    ],
+    "glossary": {
+      "Ketertarikan interpersonal": "Kecenderungan untuk menyukai atau membangun hubungan dengan individu lain.",
+      "Resiprositas": "Prinsip timbal balik dalam interaksi atau hubungan sosial.",
+      "Kedekatan": "Jarak fisik atau kesempatan interaksi yang dapat memengaruhi hubungan antarindividu."
+    },
+    "references": [
+      {
+        "title": "OpenStax Psychology 2e - Social Psychology",
+        "url": "https://openstax.org/books/psychology-2e/pages/12-introduction"
+      },
+      {
+        "title": "American Psychological Association Dictionary of Psychology",
+        "url": "https://dictionary.apa.org/"
+      }
+    ],
+    "status": "published"
+  },
+
+
+
+  {
+    "title": "Pengantar Psikologi Kepribadian",
+    "slug": "pengantar-psikologi-kepribadian",
+    "category_slug": "personality-psychology",
+    "content": [
+      {
+        "slide": 1,
+        "title": "Apa Itu Kepribadian?",
+        "text": "Kepribadian adalah pola karakteristik dalam cara seseorang berpikir, merasakan, dan berperilaku. Pola ini membuat setiap individu memiliki kecenderungan yang relatif berbeda ketika menghadapi berbagai situasi."
+      },
+      {
+        "slide": 2,
+        "title": "Bagaimana Kepribadian Terbentuk?",
+        "text": "Kepribadian berkembang melalui interaksi antara faktor biologis dan lingkungan. Faktor biologis mencakup genetika dan temperamen, sedangkan lingkungan meliputi keluarga, pendidikan, budaya, serta pengalaman hidup."
+      },
+      {
+        "slide": 3,
+        "title": "Apakah Kepribadian Bisa Berubah?",
+        "text": "Kepribadian cenderung memiliki kestabilan, tetapi bukan berarti tidak dapat berubah. Pengalaman, proses belajar, hubungan sosial, dan perubahan lingkungan dapat memengaruhi pola kepribadian seseorang sepanjang hidup."
+      },
+      {
+        "slide": 4,
+        "title": "Mengapa Kepribadian Penting Dipelajari?",
+        "text": "Memahami kepribadian membantu menjelaskan perbedaan individu dalam menghadapi masalah, membangun hubungan, dan mengambil keputusan. Namun, kepribadian tidak dapat digunakan untuk menilai seseorang hanya berdasarkan satu perilaku."
+      }
+    ],
+    "glossary": {
+      "Kepribadian": "Pola karakteristik dalam berpikir, merasakan, dan berperilaku.",
+      "Temperamen": "Kecenderungan dasar dalam respons emosional dan perilaku yang memiliki komponen biologis.",
+      "Perbedaan individu": "Variasi karakteristik psikologis antara satu individu dan individu lainnya."
+    },
+    "references": [
+      {
+        "title": "OpenStax Psychology 2e — Personality",
+        "url": "https://openstax.org/books/psychology-2e/pages/11-introduction"
+      },
+      {
+        "title": "APA Dictionary of Psychology — Personality",
+        "url": "https://dictionary.apa.org/personality"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "title": "Lima Dimensi Kepribadian (Big Five)",
+    "slug": "teori-big-five-personality",
+    "category_slug": "personality-psychology",
+    "content": [
+      {
+        "slide": 1,
+        "title": "Mengenal Model Big Five",
+        "text": "Big Five adalah model psikologi yang menjelaskan kepribadian melalui lima dimensi utama. Model ini banyak digunakan dalam penelitian karena membantu menggambarkan variasi karakteristik individu secara sistematis."
+      },
+      {
+        "slide": 2,
+        "title": "Lima Dimensi Utama",
+        "text": "Lima dimensinya adalah Openness (keterbukaan terhadap pengalaman), Conscientiousness (kedisiplinan dan tanggung jawab), Extraversion (kecenderungan mencari interaksi sosial), Agreeableness (keramahan dan kerja sama), serta Neuroticism (kecenderungan mengalami emosi negatif)."
+      },
+      {
+        "slide": 3,
+        "title": "Bagaimana Cara Memahaminya?",
+        "text": "Setiap individu memiliki tingkat yang berbeda pada kelima dimensi tersebut. Seseorang dapat memiliki keterbukaan tinggi, tetapi tingkat ekstraversi yang lebih rendah. Tidak ada satu kombinasi yang otomatis menjadikan seseorang lebih baik daripada orang lain."
+      },
+      {
+        "slide": 4,
+        "title": "Kegunaan Model Big Five",
+        "text": "Model Big Five membantu peneliti memahami hubungan antara karakteristik kepribadian dan berbagai aspek kehidupan. Model ini bukan alat untuk menentukan seluruh perilaku seseorang atau memprediksi masa depannya secara mutlak."
+      }
+    ],
+    "glossary": {
+      "Big Five": "Model kepribadian yang terdiri atas lima dimensi utama.",
+      "Openness": "Kecenderungan terbuka terhadap ide, pengalaman, dan hal baru.",
+      "Conscientiousness": "Kecenderungan terorganisasi, bertanggung jawab, dan tekun.",
+      "Extraversion": "Dimensi yang berkaitan dengan aktivitas sosial dan ekspresi energi.",
+      "Agreeableness": "Kecenderungan kooperatif, penuh pertimbangan, dan memperhatikan orang lain.",
+      "Neuroticism": "Kecenderungan mengalami emosi negatif seperti kecemasan atau kesedihan."
+    },
+    "references": [
+      {
+        "title": "OpenStax Psychology 2e — Personality",
+        "url": "https://openstax.org/books/psychology-2e/pages/11-introduction"
+      },
+      {
+        "title": "Soto, C. J. — The Little Six Personality Dimensions",
+        "url": "https://doi.org/10.1037/pspp0000106"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "title": "Temperamen dan Karakter",
+    "slug": "temperamen-dan-karakter",
+    "category_slug": "personality-psychology",
+    "content": [
+      {
+        "slide": 1,
+        "title": "Dua Konsep yang Berbeda",
+        "text": "Temperamen dan karakter merupakan dua konsep yang berkaitan dengan kepribadian, tetapi tidak memiliki arti yang sama. Temperamen berhubungan dengan kecenderungan respons dasar, sedangkan karakter berkaitan dengan pola nilai dan kualitas perilaku yang berkembang melalui pengalaman."
+      },
+      {
+        "slide": 2,
+        "title": "Mengenal Temperamen",
+        "text": "Temperamen dapat terlihat dari perbedaan respons individu terhadap lingkungan. Misalnya, ada anak yang cenderung mudah beradaptasi dengan situasi baru, sedangkan anak lain membutuhkan waktu lebih lama untuk merasa nyaman."
+      },
+      {
+        "slide": 3,
+        "title": "Mengenal Karakter",
+        "text": "Karakter berkaitan dengan nilai, kebiasaan, dan prinsip yang memengaruhi tindakan seseorang. Tanggung jawab, kejujuran, dan kepedulian merupakan contoh kualitas karakter yang dapat dikembangkan melalui pembelajaran dan pengalaman."
+      },
+      {
+        "slide": 4,
+        "title": "Hubungan Keduanya",
+        "text": "Temperamen dapat memengaruhi cara seseorang merespons situasi, tetapi tidak menentukan karakter atau tindakannya secara mutlak. Lingkungan, pendidikan, dan keputusan individu turut membentuk bagaimana kecenderungan dasar tersebut diekspresikan."
+      }
+    ],
+    "glossary": {
+      "Temperamen": "Kecenderungan dasar dalam respons emosional dan perilaku.",
+      "Karakter": "Kualitas moral dan pola nilai yang tercermin dalam tindakan seseorang.",
+      "Regulasi diri": "Kemampuan mengelola emosi, pikiran, dan perilaku untuk mencapai tujuan."
+    },
+    "references": [
+      {
+        "title": "APA Dictionary of Psychology — Temperament",
+        "url": "https://dictionary.apa.org/temperament"
+      },
+      {
+        "title": "OpenStax Psychology 2e — Personality",
+        "url": "https://openstax.org/books/psychology-2e/pages/11-introduction"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "title": "Teori Psikodinamik Sigmund Freud",
+    "slug": "teori-psikodinamik-freud",
+    "category_slug": "personality-psychology",
+    "content": [
+      {
+        "slide": 1,
+        "title": "Mengenal Teori Freud",
+        "text": "Sigmund Freud mengembangkan pendekatan psikodinamik yang menekankan peran proses mental tidak sadar, konflik psikologis, dan pengalaman masa kanak-kanak dalam perkembangan kepribadian."
+      },
+      {
+        "slide": 2,
+        "title": "Id, Ego, dan Superego",
+        "text": "Dalam model struktural Freud, id mewakili dorongan dasar, ego berfungsi mempertimbangkan kenyataan, sedangkan superego berkaitan dengan nilai dan standar moral yang telah diinternalisasi."
+      },
+      {
+        "slide": 3,
+        "title": "Mekanisme Pertahanan Diri",
+        "text": "Freud juga memperkenalkan konsep mekanisme pertahanan diri, yaitu proses psikologis yang membantu individu menghadapi kecemasan atau konflik batin. Contohnya adalah penyangkalan, rasionalisasi, dan proyeksi."
+      },
+      {
+        "slide": 4,
+        "title": "Pengaruh dan Keterbatasan Teori",
+        "text": "Teori Freud memiliki pengaruh besar terhadap perkembangan psikologi dan psikoterapi. Namun, sejumlah gagasannya sulit diuji secara ilmiah dan beberapa konsepnya tidak didukung bukti empiris yang kuat menurut standar penelitian modern."
+      }
+    ],
+    "glossary": {
+      "Psikodinamik": "Pendekatan yang menekankan pengaruh proses mental tidak sadar dan konflik psikologis.",
+      "Id": "Bagian dalam model Freud yang mewakili dorongan dasar.",
+      "Ego": "Bagian dalam model Freud yang mempertimbangkan tuntutan kenyataan.",
+      "Superego": "Bagian dalam model Freud yang berkaitan dengan standar moral.",
+      "Mekanisme pertahanan diri": "Proses psikologis yang membantu mengurangi kecemasan atau konflik batin."
+    },
+    "references": [
+      {
+        "title": "OpenStax Psychology 2e — Freud and the Psychodynamic Perspective",
+        "url": "https://openstax.org/books/psychology-2e/pages/11-2-freud-and-the-psychodynamic-perspective"
+      },
+      {
+        "title": "APA Dictionary of Psychology — Defense Mechanism",
+        "url": "https://dictionary.apa.org/defense-mechanism"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "title": "Teori Humanistik dalam Kepribadian",
+    "slug": "teori-humanistik-kepribadian",
+    "category_slug": "personality-psychology",
+    "content": [
+      {
+        "slide": 1,
+        "title": "Apa Itu Psikologi Humanistik?",
+        "text": "Psikologi humanistik merupakan pendekatan yang menekankan pengalaman subjektif, kebebasan memilih, potensi, dan perkembangan manusia. Pendekatan ini berkembang sebagai salah satu perspektif dalam memahami kepribadian."
+      },
+      {
+        "slide": 2,
+        "title": "Pandangan Carl Rogers",
+        "text": "Carl Rogers menekankan pentingnya konsep diri dalam perkembangan kepribadian. Ia menjelaskan bahwa penerimaan positif tanpa syarat dapat membantu seseorang mengembangkan pemahaman diri yang lebih sehat."
+      },
+      {
+        "slide": 3,
+        "title": "Aktualisasi Diri Menurut Maslow",
+        "text": "Abraham Maslow memperkenalkan konsep aktualisasi diri, yaitu proses mengembangkan potensi dan kemampuan pribadi. Dalam teorinya, kebutuhan manusia digambarkan melalui beberapa tingkatan, mulai dari kebutuhan fisiologis hingga aktualisasi diri."
+      },
+      {
+        "slide": 4,
+        "title": "Kontribusi Pendekatan Humanistik",
+        "text": "Pendekatan humanistik memberikan perhatian pada pengalaman pribadi, tujuan hidup, dan potensi manusia. Meskipun demikian, beberapa konsepnya sulit diukur secara objektif dan tidak selalu menggambarkan kompleksitas perilaku manusia."
+      }
+    ],
+    "glossary": {
+      "Humanistik": "Pendekatan psikologi yang menekankan pengalaman subjektif dan potensi manusia.",
+      "Konsep diri": "Persepsi dan pemahaman seseorang mengenai dirinya sendiri.",
+      "Penerimaan positif tanpa syarat": "Penerimaan terhadap individu tanpa menjadikan penghargaan bergantung pada perilaku tertentu.",
+      "Aktualisasi diri": "Proses mengembangkan potensi dan kemampuan pribadi."
+    },
+    "references": [
+      {
+        "title": "OpenStax Psychology 2e — Humanistic Approaches",
+        "url": "https://openstax.org/books/psychology-2e/pages/11-3-humanistic-approaches"
+      },
+      {
+        "title": "Rogers, C. R. — A Theory of Therapy, Personality, and Interpersonal Relationships",
+        "url": "https://doi.org/10.1037/10793-000"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "title": "Apakah Kepribadian Menentukan Perilaku?",
+    "slug": "kepribadian-dan-perilaku",
+    "category_slug": "personality-psychology",
+    "content": [
+      {
+        "slide": 1,
+        "title": "Kepribadian dan Tindakan",
+        "text": "Kepribadian dapat memengaruhi kecenderungan seseorang dalam bertindak, tetapi tidak sepenuhnya menentukan perilakunya. Tindakan manusia juga dipengaruhi oleh situasi, tujuan, aturan sosial, dan kondisi lingkungan."
+      },
+      {
+        "slide": 2,
+        "title": "Pengaruh Situasi",
+        "text": "Seseorang yang biasanya pendiam dapat menjadi lebih aktif ketika membahas topik yang dikuasainya. Sebaliknya, individu yang mudah bergaul mungkin memilih diam dalam situasi yang tidak nyaman."
+      },
+      {
+        "slide": 3,
+        "title": "Interaksi Individu dan Lingkungan",
+        "text": "Perilaku terbentuk melalui interaksi antara karakteristik individu dan kondisi lingkungan. Karena itu, memahami tindakan seseorang memerlukan pertimbangan terhadap kepribadian sekaligus situasi yang sedang dihadapinya."
+      },
+      {
+        "slide": 4,
+        "title": "Menghindari Penilaian yang Terburu-buru",
+        "text": "Satu tindakan tidak cukup untuk menyimpulkan kepribadian seseorang. Penilaian yang lebih akurat memerlukan pengamatan terhadap pola perilaku dalam berbagai situasi dan rentang waktu."
+      }
+    ],
+    "glossary": {
+      "Perilaku": "Tindakan atau respons individu terhadap rangsangan dan situasi.",
+      "Situasi": "Kondisi lingkungan atau keadaan yang dihadapi seseorang.",
+      "Interaksi individu-lingkungan": "Hubungan timbal balik antara karakteristik pribadi dan kondisi lingkungan.",
+      "Konsistensi perilaku": "Kecenderungan munculnya pola perilaku yang relatif serupa dalam situasi tertentu."
+    },
+    "references": [
+      {
+        "title": "OpenStax Psychology 2e — Personality",
+        "url": "https://openstax.org/books/psychology-2e/pages/11-introduction"
+      },
+      {
+        "title": "Mischel, W. — Personality and Assessment",
+        "url": "https://doi.org/10.1037/h0045228"
+      }
+    ],
+    "status": "published"
+  },
+
+
+
+  {
+    "title": "Pengantar Psikologi Klinis",
+    "slug": "pengantar-psikologi-klinis",
+    "category_slug": "clinical-psychology",
+    "content": [
+      {
+        "slide": 1,
+        "title": "Apa Itu Psikologi Klinis?",
+        "text": "Psikologi klinis adalah cabang psikologi yang mempelajari, menilai, dan membantu menangani berbagai permasalahan psikologis serta kesehatan mental. Bidang ini menggunakan pendekatan ilmiah untuk memahami pikiran, emosi, dan perilaku manusia."
+      },
+      {
+        "slide": 2,
+        "title": "Peran Psikolog Klinis",
+        "text": "Psikolog klinis dapat melakukan asesmen psikologis, memberikan psikoterapi, membantu individu memahami permasalahannya, serta mendukung peningkatan kesejahteraan psikologis. Psikolog bekerja berdasarkan kompetensi profesional dan bukti ilmiah."
+      },
+      {
+        "slide": 3,
+        "title": "Ruang Lingkup Psikologi Klinis",
+        "text": "Psikologi klinis mencakup berbagai permasalahan, seperti kecemasan, depresi, kesulitan mengelola emosi, trauma, dan masalah hubungan interpersonal. Bidang ini juga berperan dalam pencegahan masalah psikologis serta peningkatan kualitas hidup."
+      },
+      {
+        "slide": 4,
+        "title": "Kapan Perlu Konsultasi Profesional?",
+        "text": "Seseorang dapat mempertimbangkan bantuan profesional ketika kesulitan psikologis berlangsung terus-menerus atau mulai mengganggu aktivitas sehari-hari. Psikolog klinis atau psikiater dapat membantu melakukan evaluasi sesuai kewenangannya. Materi edukasi ini bukan pengganti pemeriksaan, diagnosis, atau penanganan profesional."
+      }
+    ],
+    "glossary": {
+      "Psikologi klinis": "Cabang psikologi yang berfokus pada asesmen, pemahaman, dan penanganan permasalahan psikologis.",
+      "Asesmen psikologis": "Proses pengumpulan informasi untuk memahami kondisi psikologis seseorang.",
+      "Psikoterapi": "Pendekatan profesional untuk membantu seseorang mengatasi permasalahan psikologis melalui metode psikologis."
+    },
+    "references": [
+      {
+        "title": "American Psychological Association - Clinical Psychology",
+        "url": "https://www.apa.org/ed/graduate/specialize/clinical"
+      },
+      {
+        "title": "OpenStax - Psychology 2e",
+        "url": "https://openstax.org/details/books/psychology-2e"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "title": "Memahami Kesehatan Mental",
+    "slug": "memahami-kesehatan-mental",
+    "category_slug": "clinical-psychology",
+    "content": [
+      {
+        "slide": 1,
+        "title": "Apa Itu Kesehatan Mental?",
+        "text": "Kesehatan mental merupakan kondisi kesejahteraan psikologis yang memengaruhi cara seseorang berpikir, merasakan emosi, menghadapi tekanan, dan menjalin hubungan dengan orang lain. Kesehatan mental merupakan bagian penting dari kesehatan secara keseluruhan."
+      },
+      {
+        "slide": 2,
+        "title": "Faktor yang Memengaruhi",
+        "text": "Kesehatan mental dipengaruhi oleh berbagai faktor, termasuk kondisi biologis, pengalaman hidup, lingkungan keluarga, hubungan sosial, pendidikan, dan kondisi ekonomi. Faktor-faktor tersebut dapat saling berinteraksi dan memengaruhi kondisi psikologis seseorang."
+      },
+      {
+        "slide": 3,
+        "title": "Menjaga Kesehatan Mental",
+        "text": "Beberapa kebiasaan yang mendukung kesehatan mental antara lain menjaga pola tidur, melakukan aktivitas fisik, membangun hubungan sosial yang sehat, mengelola tekanan, dan menyediakan waktu untuk beristirahat. Setiap orang dapat memiliki kebutuhan yang berbeda."
+      },
+      {
+        "slide": 4,
+        "title": "Menjaga Kesehatan Mental dan Mencari Bantuan",
+        "text": "Menjaga kesehatan mental bukan berarti seseorang harus selalu merasa bahagia atau bebas dari masalah. Jika kesulitan emosional berlangsung lama atau mengganggu kehidupan sehari-hari, bantuan profesional dapat dipertimbangkan. Hindari menyimpulkan kondisi diri sendiri hanya berdasarkan informasi atau daftar gejala di internet."
+      }
+    ],
+    "glossary": {
+      "Kesehatan mental": "Kondisi kesejahteraan psikologis yang memengaruhi cara seseorang berpikir, merasakan, dan bertindak.",
+      "Kesejahteraan psikologis": "Keadaan ketika seseorang mampu menjalani kehidupan dan menghadapi berbagai tantangan secara adaptif.",
+      "Faktor risiko": "Kondisi yang dapat meningkatkan kemungkinan munculnya suatu permasalahan kesehatan."
+    },
+    "references": [
+      {
+        "title": "World Health Organization - Mental Health",
+        "url": "https://www.who.int/health-topics/mental-health"
+      },
+      {
+        "title": "National Institute of Mental Health - Caring for Your Mental Health",
+        "url": "https://www.nimh.nih.gov/health/topics/caring-for-your-mental-health"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "title": "Mengenal Gangguan Kecemasan",
+    "slug": "mengenal-gangguan-kecemasan",
+    "category_slug": "clinical-psychology",
+    "content": [
+      {
+        "slide": 1,
+        "title": "Apa Itu Gangguan Kecemasan?",
+        "text": "Kecemasan merupakan respons alami terhadap situasi yang dianggap mengancam atau tidak pasti. Namun, gangguan kecemasan melibatkan rasa takut atau khawatir yang berlebihan, sulit dikendalikan, dan dapat mengganggu kehidupan sehari-hari."
+      },
+      {
+        "slide": 2,
+        "title": "Jenis Gangguan Kecemasan",
+        "text": "Gangguan kecemasan memiliki beberapa bentuk, seperti gangguan kecemasan umum, gangguan panik, kecemasan sosial, dan fobia spesifik. Setiap jenis memiliki karakteristik dan pola gejala yang berbeda."
+      },
+      {
+        "slide": 3,
+        "title": "Gejala dan Dampaknya",
+        "text": "Gejala dapat mencakup kekhawatiran berlebihan, kesulitan berkonsentrasi, ketegangan otot, gangguan tidur, dan rasa gelisah. Pada sebagian orang, kecemasan juga dapat memengaruhi aktivitas belajar, pekerjaan, dan hubungan sosial."
+      },
+      {
+        "slide": 4,
+        "title": "Penanganan dan Konsultasi Profesional",
+        "text": "Penanganan gangguan kecemasan dapat melibatkan psikoterapi, seperti terapi perilaku kognitif, dan evaluasi medis apabila diperlukan. Pertimbangkan konsultasi profesional jika kecemasan terasa berlebihan atau mengganggu aktivitas. Gejala tertentu saja tidak cukup untuk memastikan seseorang mengalami gangguan kecemasan."
+      }
+    ],
+    "glossary": {
+      "Kecemasan": "Respons emosional terhadap ancaman atau ketidakpastian yang dirasakan.",
+      "Gangguan kecemasan": "Kelompok gangguan psikologis yang ditandai rasa takut atau khawatir berlebihan dan mengganggu fungsi kehidupan.",
+      "Terapi perilaku kognitif": "Pendekatan psikoterapi yang membantu seseorang memahami dan mengubah pola pikir serta perilaku yang kurang adaptif."
+    },
+    "references": [
+      {
+        "title": "National Institute of Mental Health - Anxiety Disorders",
+        "url": "https://www.nimh.nih.gov/health/topics/anxiety-disorders"
+      },
+      {
+        "title": "American Psychological Association - Anxiety",
+        "url": "https://www.apa.org/topics/anxiety"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "title": "Memahami Depresi",
+    "slug": "memahami-depresi",
+    "category_slug": "clinical-psychology",
+    "content": [
+      {
+        "slide": 1,
+        "title": "Apa Itu Depresi?",
+        "text": "Depresi merupakan gangguan suasana hati yang dapat memengaruhi perasaan, pikiran, perilaku, dan aktivitas sehari-hari. Kondisi ini berbeda dari kesedihan biasa karena dapat berlangsung lebih lama dan menimbulkan gangguan yang berarti dalam kehidupan seseorang."
+      },
+      {
+        "slide": 2,
+        "title": "Gejala Depresi",
+        "text": "Gejala depresi dapat mencakup suasana hati sedih yang berkepanjangan, kehilangan minat terhadap aktivitas, perubahan pola tidur atau nafsu makan, kelelahan, dan kesulitan berkonsentrasi. Gejala yang dialami dapat berbeda pada setiap individu."
+      },
+      {
+        "slide": 3,
+        "title": "Faktor yang Berperan",
+        "text": "Depresi dapat dipengaruhi oleh interaksi berbagai faktor, seperti faktor genetik, biologis, psikologis, dan lingkungan. Pengalaman hidup yang berat atau tekanan berkepanjangan juga dapat berperan, tetapi tidak ada satu penyebab tunggal yang berlaku bagi semua orang."
+      },
+      {
+        "slide": 4,
+        "title": "Penanganan dan Bantuan Profesional",
+        "text": "Depresi dapat ditangani melalui psikoterapi, pengobatan medis oleh tenaga kesehatan yang berwenang, atau kombinasi keduanya sesuai hasil evaluasi. Jika perubahan suasana hati dan kehilangan minat berlangsung terus-menerus atau mengganggu kehidupan, konsultasikan dengan profesional. Informasi gejala di internet tidak dapat menggantikan diagnosis."
+      }
+    ],
+    "glossary": {
+      "Depresi": "Gangguan suasana hati yang memengaruhi emosi, pikiran, perilaku, dan fungsi kehidupan sehari-hari.",
+      "Anhedonia": "Berkurangnya kemampuan untuk merasakan minat atau kesenangan terhadap aktivitas yang sebelumnya disukai.",
+      "Psikoterapi": "Penanganan profesional yang menggunakan metode psikologis untuk membantu mengatasi permasalahan."
+    },
+    "references": [
+      {
+        "title": "World Health Organization - Depressive Disorder",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/depression"
+      },
+      {
+        "title": "National Institute of Mental Health - Depression",
+        "url": "https://www.nimh.nih.gov/health/topics/depression"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "title": "Asesmen dan Diagnosis Psikologis",
+    "slug": "asesmen-dan-diagnosis-psikologis",
+    "category_slug": "clinical-psychology",
+    "content": [
+      {
+        "slide": 1,
+        "title": "Apa Itu Asesmen Psikologis?",
+        "text": "Asesmen psikologis merupakan proses sistematis untuk mengumpulkan dan menganalisis informasi mengenai kondisi psikologis seseorang. Proses ini membantu profesional memahami kebutuhan, kemampuan, perilaku, dan kemungkinan permasalahan yang dialami."
+      },
+      {
+        "slide": 2,
+        "title": "Metode Asesmen",
+        "text": "Asesmen dapat menggunakan wawancara, observasi, kuesioner, riwayat kehidupan, serta tes psikologis yang sesuai. Pemilihan metode bergantung pada tujuan pemeriksaan dan karakteristik individu yang dinilai."
+      },
+      {
+        "slide": 3,
+        "title": "Bagaimana Diagnosis Ditetapkan?",
+        "text": "Diagnosis psikologis atau psikiatris ditetapkan melalui evaluasi menyeluruh berdasarkan kriteria profesional yang relevan. Profesional mempertimbangkan pola gejala, durasi, tingkat keparahan, dampak terhadap kehidupan, serta kemungkinan penjelasan lainnya."
+      },
+      {
+        "slide": 4,
+        "title": "Jangan Melakukan Diagnosis Sendiri",
+        "text": "Memiliki satu atau beberapa gejala tertentu tidak otomatis berarti seseorang mengalami gangguan mental. Tes daring dan daftar gejala hanya dapat memberikan informasi awal, bukan diagnosis. Pemeriksaan dan interpretasi hasil perlu dilakukan oleh profesional yang memiliki kompetensi sesuai kewenangannya."
+      }
+    ],
+    "glossary": {
+      "Asesmen psikologis": "Proses sistematis untuk memperoleh informasi mengenai kondisi psikologis seseorang.",
+      "Diagnosis": "Penetapan suatu kondisi berdasarkan evaluasi dan kriteria profesional.",
+      "Observasi": "Metode pengumpulan informasi melalui pengamatan terhadap perilaku atau keadaan tertentu."
+    },
+    "references": [
+      {
+        "title": "American Psychological Association - Psychological Assessment",
+        "url": "https://www.apa.org/topics/testing-assessment-measurement"
+      },
+      {
+        "title": "National Institute of Mental Health - Mental Illness",
+        "url": "https://www.nimh.nih.gov/health/statistics/mental-illness"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "title": "Mengenal Psikoterapi",
+    "slug": "mengenal-psikoterapi",
+    "category_slug": "clinical-psychology",
+    "content": [
+      {
+        "slide": 1,
+        "title": "Apa Itu Psikoterapi?",
+        "text": "Psikoterapi adalah metode penanganan profesional yang menggunakan pendekatan psikologis untuk membantu seseorang memahami dan mengatasi permasalahan emosional, perilaku, atau hubungan sosial. Psikoterapi dilakukan oleh tenaga profesional yang memiliki kompetensi sesuai bidangnya."
+      },
+      {
+        "slide": 2,
+        "title": "Jenis Pendekatan Psikoterapi",
+        "text": "Beberapa pendekatan psikoterapi meliputi terapi perilaku kognitif, terapi interpersonal, terapi psikodinamik, dan pendekatan humanistik. Setiap pendekatan memiliki prinsip serta metode yang berbeda."
+      },
+      {
+        "slide": 3,
+        "title": "Bagaimana Psikoterapi Berlangsung?",
+        "text": "Psikoterapi umumnya melibatkan percakapan terarah antara klien dan profesional. Prosesnya dapat mencakup pemahaman masalah, penetapan tujuan, latihan keterampilan, dan evaluasi perkembangan. Durasi serta metode terapi disesuaikan dengan kebutuhan individu."
+      },
+      {
+        "slide": 4,
+        "title": "Memperoleh Bantuan yang Tepat",
+        "text": "Pendekatan terapi sebaiknya dipilih berdasarkan kebutuhan individu, bukti ilmiah, dan kompetensi profesional yang memberikan layanan. Jika seseorang membutuhkan bantuan, konsultasi dapat menjadi langkah awal untuk memahami pilihan penanganan. Hindari menentukan diagnosis atau metode pengobatan sendiri berdasarkan informasi umum."
+      }
+    ],
+    "glossary": {
+      "Psikoterapi": "Metode penanganan profesional yang menggunakan pendekatan psikologis.",
+      "Terapi perilaku kognitif": "Pendekatan terapi yang berfokus pada hubungan antara pikiran, emosi, dan perilaku.",
+      "Klien": "Individu yang menerima layanan atau bantuan profesional."
+    },
+    "references": [
+      {
+        "title": "American Psychological Association - Understanding Psychotherapy",
+        "url": "https://www.apa.org/topics/psychotherapy"
+      },
+      {
+        "title": "National Institute of Mental Health - Psychotherapies",
+        "url": "https://www.nimh.nih.gov/health/topics/psychotherapies"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "title": "Mengenal ADHD",
+    "slug": "mengenal-adhd",
+    "category_slug": "clinical-psychology",
+    "content": [
+      {
+        "slide": 1,
+        "title": "Apa Itu ADHD?",
+        "text": "Attention-Deficit/Hyperactivity Disorder (ADHD) merupakan gangguan perkembangan saraf yang berkaitan dengan pola kurang perhatian, hiperaktivitas, dan impulsivitas. Karakteristik tersebut dapat memengaruhi aktivitas belajar, pekerjaan, dan hubungan sosial."
+      },
+      {
+        "slide": 2,
+        "title": "Karakteristik ADHD",
+        "text": "ADHD memiliki tiga kelompok karakteristik utama, yaitu dominan kurang perhatian, dominan hiperaktivitas-impulsivitas, dan kombinasi keduanya. Bentuk serta tingkat kesulitannya dapat berbeda pada setiap individu."
+      },
+      {
+        "slide": 3,
+        "title": "Dampak dan Dukungan",
+        "text": "ADHD dapat membuat seseorang mengalami kesulitan mengatur waktu, mempertahankan perhatian, mengendalikan impuls, atau menyelesaikan tugas. Dukungan dapat mencakup edukasi, strategi perilaku, penyesuaian lingkungan belajar, psikoterapi, dan pengobatan berdasarkan evaluasi medis."
+      },
+      {
+        "slide": 4,
+        "title": "Penanganan dan Konsultasi ADHD",
+        "text": "Jika pola kurang perhatian, hiperaktivitas, atau impulsivitas berlangsung dan mengganggu kehidupan, evaluasi profesional dapat membantu memahami penyebabnya. Kesulitan berkonsentrasi atau mudah bosan saja tidak cukup untuk menyimpulkan ADHD. Diagnosis memerlukan pemeriksaan menyeluruh oleh profesional yang kompeten."
+      }
+    ],
+    "glossary": {
+      "ADHD": "Gangguan perkembangan saraf yang ditandai pola kurang perhatian dan/atau hiperaktivitas-impulsivitas.",
+      "Hiperaktivitas": "Pola aktivitas atau gerakan yang berlebihan dan sulit dikendalikan sesuai situasi.",
+      "Impulsivitas": "Kecenderungan bertindak secara cepat tanpa mempertimbangkan konsekuensi secara memadai."
+    },
+    "references": [
+      {
+        "title": "National Institute of Mental Health - Attention-Deficit/Hyperactivity Disorder",
+        "url": "https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd"
+      },
+      {
+        "title": "Centers for Disease Control and Prevention - ADHD",
+        "url": "https://www.cdc.gov/adhd/"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "title": "Mengenal Narcissistic Personality Disorder",
+    "slug": "mengenal-narcissistic-personality-disorder",
+    "category_slug": "clinical-psychology",
+    "content": [
+      {
+        "slide": 1,
+        "title": "Apa Itu NPD?",
+        "text": "Narcissistic Personality Disorder (NPD) atau gangguan kepribadian narsistik merupakan gangguan kepribadian yang ditandai pola menetap berupa kebutuhan akan kekaguman, rasa penting diri yang berlebihan, dan kesulitan tertentu dalam memahami kebutuhan atau perasaan orang lain. Kondisi ini dapat memengaruhi hubungan interpersonal dan fungsi kehidupan."
+      },
+      {
+        "slide": 2,
+        "title": "Karakteristik NPD",
+        "text": "Karakteristik yang dapat ditemukan meliputi rasa superioritas, kebutuhan akan pengakuan, fantasi tentang keberhasilan atau kekuasaan, serta sensitivitas terhadap kritik. Namun, karakteristik tersebut tidak selalu muncul dengan cara yang sama pada setiap individu."
+      },
+      {
+        "slide": 3,
+        "title": "Dampak terhadap Kehidupan",
+        "text": "Pola kepribadian yang berkaitan dengan NPD dapat menimbulkan kesulitan dalam hubungan sosial, pekerjaan, dan kehidupan pribadi. Individu juga dapat mengalami permasalahan emosional ketika menghadapi kritik, kegagalan, atau konflik interpersonal."
+      },
+      {
+        "slide": 4,
+        "title": "Penanganan dan Evaluasi Profesional",
+        "text": "Psikoterapi dapat menjadi bagian penting dalam penanganan NPD. Evaluasi perlu dilakukan oleh profesional untuk memahami pola kepribadian secara menyeluruh dan membedakannya dari kondisi lain. Jangan memberi label NPD kepada diri sendiri atau orang lain hanya berdasarkan perilaku tertentu, seperti egois, percaya diri, atau sulit menerima kritik."
+      }
+    ],
+    "glossary": {
+      "Narcissistic Personality Disorder": "Gangguan kepribadian dengan pola menetap berupa kebutuhan akan kekaguman, rasa penting diri berlebihan, dan kesulitan interpersonal.",
+      "Gangguan kepribadian": "Pola pengalaman batin dan perilaku yang menetap serta dapat menimbulkan kesulitan dalam fungsi kehidupan.",
+      "Empati": "Kemampuan memahami atau mempertimbangkan perasaan dan sudut pandang orang lain."
+    },
+    "references": [
+      {
+        "title": "Merck Manual - Narcissistic Personality Disorder",
+        "url": "https://www.merckmanuals.com/professional/psychiatric-disorders/personality-disorders/narcissistic-personality-disorder-npd"
+      },
+      {
+        "title": "Cleveland Clinic - Narcissistic Personality Disorder",
+        "url": "https://my.clevelandclinic.org/health/diseases/9742-narcissistic-personality-disorder"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "title": "Mengenal Gangguan Bipolar",
+    "slug": "mengenal-gangguan-bipolar",
+    "category_slug": "clinical-psychology",
+    "content": [
+      {
+        "slide": 1,
+        "title": "Apa Itu Gangguan Bipolar?",
+        "text": "Gangguan bipolar merupakan gangguan suasana hati yang ditandai episode perubahan suasana hati dan tingkat energi yang berbeda dari kondisi biasanya. Episode tersebut dapat berupa mania atau hipomania dan depresi, bergantung pada jenis gangguannya."
+      },
+      {
+        "slide": 2,
+        "title": "Episode Mania dan Depresi",
+        "text": "Episode mania dapat melibatkan peningkatan energi, aktivitas, dan suasana hati yang sangat tinggi atau mudah tersinggung. Episode depresi dapat melibatkan suasana hati rendah, kehilangan minat, dan berkurangnya energi. Perubahan ini berbeda dari fluktuasi suasana hati sehari-hari."
+      },
+      {
+        "slide": 3,
+        "title": "Dampak terhadap Kehidupan",
+        "text": "Perubahan suasana hati yang terjadi dalam episode bipolar dapat memengaruhi penilaian, pola tidur, hubungan sosial, pendidikan, pekerjaan, dan pengambilan keputusan. Dukungan keluarga serta penanganan profesional dapat membantu pengelolaan kondisi."
+      },
+      {
+        "slide": 4,
+        "title": "Penanganan dan Konsultasi Bipolar",
+        "text": "Penanganan dapat melibatkan obat yang diresepkan psikiater, psikoterapi, edukasi, dan pemantauan kondisi secara berkala. Konsultasi profesional diperlukan jika perubahan suasana hati dan energi terjadi secara ekstrem atau mengganggu kehidupan. Perubahan mood biasa tidak otomatis berarti gangguan bipolar."
+      }
+    ],
+    "glossary": {
+      "Gangguan bipolar": "Gangguan suasana hati yang melibatkan episode mania atau hipomania dan dapat disertai episode depresi.",
+      "Mania": "Episode peningkatan suasana hati, energi, dan aktivitas yang intens serta dapat mengganggu fungsi kehidupan.",
+      "Hipomania": "Episode peningkatan suasana hati dan energi yang lebih ringan dibandingkan mania, tetapi tetap merupakan perubahan dari kondisi biasanya."
+    },
+    "references": [
+      {
+        "title": "National Institute of Mental Health - Bipolar Disorder",
+        "url": "https://www.nimh.nih.gov/health/topics/bipolar-disorder"
+      },
+      {
+        "title": "National Health Service - Bipolar Disorder",
+        "url": "https://www.nhs.uk/mental-health/conditions/bipolar-disorder/overview/"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "title": "Mengenal OCD",
+    "slug": "mengenal-ocd",
+    "category_slug": "clinical-psychology",
+    "content": [
+      {
+        "slide": 1,
+        "title": "Apa Itu OCD?",
+        "text": "Obsessive-Compulsive Disorder (OCD) merupakan gangguan psikologis yang ditandai obsesi, kompulsi, atau keduanya. Kondisi ini dapat menyebabkan tekanan emosional dan mengganggu aktivitas sehari-hari."
+      },
+      {
+        "slide": 2,
+        "title": "Obsesi dan Kompulsi",
+        "text": "Obsesi adalah pikiran, dorongan, atau gambaran mental yang muncul berulang kali dan menimbulkan tekanan. Kompulsi adalah perilaku atau tindakan mental berulang yang dilakukan sebagai respons terhadap obsesi atau berdasarkan aturan tertentu."
+      },
+      {
+        "slide": 3,
+        "title": "Dampak OCD",
+        "text": "OCD dapat menghabiskan banyak waktu dan mengganggu kegiatan belajar, pekerjaan, hubungan sosial, serta rutinitas sehari-hari. Bentuk obsesi dan kompulsi dapat berbeda pada setiap individu dan tidak selalu berkaitan dengan kebersihan atau kerapian."
+      },
+      {
+        "slide": 4,
+        "title": "Penanganan dan Konsultasi OCD",
+        "text": "Penanganan OCD dapat melibatkan terapi perilaku kognitif, termasuk Exposure and Response Prevention (ERP), serta pengobatan berdasarkan evaluasi profesional. Konsultasikan dengan tenaga profesional jika pikiran atau tindakan berulang menimbulkan tekanan dan mengganggu kehidupan. Menyukai kerapian atau kebersihan saja tidak berarti seseorang mengalami OCD."
+      }
+    ],
+    "glossary": {
+      "OCD": "Gangguan psikologis yang ditandai obsesi, kompulsi, atau keduanya.",
+      "Obsesi": "Pikiran, dorongan, atau gambaran mental berulang yang menimbulkan tekanan.",
+      "Kompulsi": "Perilaku atau tindakan mental berulang yang dilakukan untuk merespons obsesi atau mengikuti aturan tertentu.",
+      "ERP": "Pendekatan terapi yang membantu individu menghadapi pemicu kecemasan tanpa melakukan kompulsi."
+    },
+    "references": [
+      {
+        "title": "National Institute of Mental Health - Obsessive-Compulsive Disorder",
+        "url": "https://www.nimh.nih.gov/health/topics/obsessive-compulsive-disorder-ocd"
+      },
+      {
+        "title": "International OCD Foundation - About OCD",
+        "url": "https://iocdf.org/about-ocd/"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "title": "Mengenal PTSD",
+    "slug": "mengenal-ptsd",
+    "category_slug": "clinical-psychology",
+    "content": [
+      {
+        "slide": 1,
+        "title": "Apa Itu PTSD?",
+        "text": "Post-Traumatic Stress Disorder (PTSD) merupakan gangguan yang dapat berkembang setelah seseorang mengalami atau menyaksikan peristiwa traumatis. Kondisi ini dapat memengaruhi emosi, pikiran, perilaku, dan rasa aman seseorang."
+      },
+      {
+        "slide": 2,
+        "title": "Karakteristik PTSD",
+        "text": "PTSD dapat melibatkan ingatan atau mimpi yang mengganggu, upaya menghindari hal-hal yang mengingatkan pada peristiwa traumatis, perubahan suasana hati dan pikiran, serta peningkatan kewaspadaan. Gejala dan pengalaman setiap individu dapat berbeda."
+      },
+      {
+        "slide": 3,
+        "title": "Dampak terhadap Kehidupan",
+        "text": "PTSD dapat memengaruhi kualitas tidur, konsentrasi, hubungan sosial, aktivitas pendidikan, dan pekerjaan. Tidak semua orang yang mengalami peristiwa traumatis akan mengembangkan PTSD karena respons terhadap pengalaman traumatis dapat berbeda-beda."
+      },
+      {
+        "slide": 4,
+        "title": "Penanganan dan Bantuan Profesional",
+        "text": "Penanganan PTSD dapat melibatkan psikoterapi yang berfokus pada trauma dan, dalam kondisi tertentu, pengobatan berdasarkan evaluasi dokter. Jika kesulitan setelah pengalaman traumatis berlangsung lama atau mengganggu aktivitas, bantuan profesional dapat dipertimbangkan. Mengalami peristiwa traumatis tidak otomatis berarti seseorang mengalami PTSD."
+      }
+    ],
+    "glossary": {
+      "PTSD": "Gangguan yang dapat berkembang setelah paparan terhadap peristiwa traumatis dan memengaruhi fungsi kehidupan.",
+      "Trauma psikologis": "Respons psikologis terhadap pengalaman yang sangat mengancam atau membebani kemampuan seseorang untuk menghadapinya.",
+      "Hiperwaspada": "Keadaan ketika seseorang terus-menerus merasa perlu mengawasi lingkungan karena menganggap adanya ancaman."
+    },
+    "references": [
+      {
+        "title": "National Institute of Mental Health - Post-Traumatic Stress Disorder",
+        "url": "https://www.nimh.nih.gov/health/topics/post-traumatic-stress-disorder-ptsd"
+      },
+      {
+        "title": "National Center for PTSD - PTSD Basics",
+        "url": "https://www.ptsd.va.gov/understand/what/ptsd_basics.asp"
+      }
+    ],
+    "status": "published"
+  },
+
+
+
+
+  {
+    "title": "Pengantar Neuropsikologi",
+    "slug": "pengantar-neuropsikologi",
+    "category_slug": "neuropsychology",
+    "content": [
+      {
+        "slide": 1,
+        "title": "Apa Itu Neuropsikologi?",
+        "text": "Neuropsikologi adalah bidang ilmu yang mempelajari hubungan antara otak, sistem saraf, dan perilaku manusia. Bidang ini berusaha memahami bagaimana aktivitas otak berkaitan dengan kemampuan berpikir, mengingat, merasakan emosi, dan melakukan berbagai aktivitas."
+      },
+      {
+        "slide": 2,
+        "title": "Hubungan Otak dan Perilaku",
+        "text": "Otak mengatur berbagai fungsi yang memungkinkan manusia berinteraksi dengan lingkungan. Aktivitas seperti berbicara, mengambil keputusan, mengendalikan gerakan, dan mengenali emosi melibatkan kerja berbagai jaringan saraf."
+      },
+      {
+        "slide": 3,
+        "title": "Apa yang Dipelajari?",
+        "text": "Neuropsikologi mempelajari fungsi kognitif seperti perhatian, memori, bahasa, dan fungsi eksekutif. Bidang ini juga mengkaji bagaimana perubahan atau gangguan pada sistem saraf dapat memengaruhi kemampuan dan perilaku seseorang."
+      },
+      {
+        "slide": 4,
+        "title": "Manfaat Neuropsikologi",
+        "text": "Neuropsikologi berkontribusi dalam penelitian otak, asesmen fungsi kognitif, dan pemahaman kondisi neurologis. Jika seseorang mengalami perubahan kemampuan berpikir, mengingat, atau berperilaku yang mengganggu aktivitas sehari-hari, pemeriksaan lebih lanjut dapat dilakukan oleh tenaga kesehatan profesional. Materi ini bukan alat untuk mendiagnosis gangguan otak secara mandiri."
+      }
+    ],
+    "glossary": {
+      "Neuropsikologi": "Bidang ilmu yang mempelajari hubungan antara fungsi otak, sistem saraf, dan perilaku.",
+      "Fungsi kognitif": "Kemampuan mental seperti perhatian, memori, bahasa, dan penalaran.",
+      "Sistem saraf": "Jaringan tubuh yang menerima, memproses, dan mengirimkan informasi melalui sinyal saraf.",
+      "Neurologis": "Hal-hal yang berkaitan dengan sistem saraf."
+    },
+    "references": [
+      {
+        "title": "Society for Clinical Neuropsychology — What Is Clinical Neuropsychology?",
+        "url": "https://scn40.org/"
+      },
+      {
+        "title": "OpenStax Anatomy and Physiology 2e — The Nervous System",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-introduction"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "title": "Struktur dan Bagian-Bagian Otak Manusia",
+    "slug": "struktur-dan-bagian-otak-manusia",
+    "category_slug": "neuropsychology",
+    "content": [
+      {
+        "slide": 1,
+        "title": "Otak sebagai Pusat Pengendali",
+        "text": "Otak merupakan organ utama dalam sistem saraf pusat yang mengolah informasi dan mengoordinasikan berbagai fungsi tubuh. Organ ini berperan dalam gerakan, persepsi, emosi, ingatan, dan proses berpikir."
+      },
+      {
+        "slide": 2,
+        "title": "Otak Besar dan Lobusnya",
+        "text": "Otak besar atau cerebrum terdiri atas beberapa bagian yang disebut lobus. Lobus frontal berperan dalam perencanaan dan pengendalian gerakan, lobus parietal memproses informasi sensorik, lobus temporal berperan dalam pendengaran dan memori, sedangkan lobus oksipital terutama memproses informasi visual."
+      },
+      {
+        "slide": 3,
+        "title": "Otak Kecil dan Batang Otak",
+        "text": "Cerebellum atau otak kecil berperan dalam koordinasi gerakan, keseimbangan, dan pembelajaran motorik. Batang otak menghubungkan otak dengan sumsum tulang belakang serta berperan dalam fungsi penting seperti pernapasan, denyut jantung, dan tingkat kesadaran."
+      },
+      {
+        "slide": 4,
+        "title": "Bagaimana Bagian Otak Bekerja?",
+        "text": "Bagian-bagian otak tidak bekerja secara terpisah. Berbagai wilayah saling berkomunikasi melalui jaringan saraf untuk menghasilkan fungsi yang kompleks. Jika mengalami gangguan gerakan, keseimbangan, penglihatan, atau fungsi tubuh lainnya, konsultasikan dengan tenaga medis. Informasi tentang bagian otak tidak dapat digunakan untuk mendiagnosis kondisi seseorang secara mandiri."
+      }
+    ],
+    "glossary": {
+      "Cerebrum": "Bagian terbesar otak yang berperan dalam berbagai fungsi kognitif dan sensorik.",
+      "Lobus frontal": "Bagian otak yang berperan dalam perencanaan, pengambilan keputusan, dan pengendalian gerakan.",
+      "Lobus parietal": "Bagian otak yang berperan dalam pemrosesan informasi sensorik.",
+      "Lobus temporal": "Bagian otak yang berperan dalam pendengaran, bahasa, dan memori.",
+      "Lobus oksipital": "Bagian otak yang terutama berperan dalam pemrosesan visual.",
+      "Cerebellum": "Bagian otak yang berperan dalam koordinasi dan keseimbangan gerakan.",
+      "Batang otak": "Bagian otak yang menghubungkan otak dengan sumsum tulang belakang dan mengatur sejumlah fungsi vital."
+    },
+    "references": [
+      {
+        "title": "OpenStax Anatomy and Physiology 2e — The Brain and Cranial Nerves",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-introduction"
+      },
+      {
+        "title": "National Institute of Neurological Disorders and Stroke",
+        "url": "https://www.ninds.nih.gov/"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "title": "Neuron dan Cara Kerja Sistem Saraf",
+    "slug": "neuron-dan-sistem-saraf",
+    "category_slug": "neuropsychology",
+    "content": [
+      {
+        "slide": 1,
+        "title": "Apa Itu Neuron?",
+        "text": "Neuron adalah sel khusus dalam sistem saraf yang berfungsi menerima dan mengirimkan informasi. Neuron memungkinkan otak dan bagian tubuh lainnya berkomunikasi melalui sinyal listrik dan kimia."
+      },
+      {
+        "slide": 2,
+        "title": "Struktur Neuron",
+        "text": "Neuron memiliki beberapa bagian utama. Dendrit menerima sinyal dari sel lain, badan sel mengandung inti sel dan mengatur aktivitas sel, sedangkan akson menghantarkan impuls menuju sel lain. Sebagian akson dilapisi mielin yang membantu mempercepat penghantaran sinyal."
+      },
+      {
+        "slide": 3,
+        "title": "Bagaimana Neuron Berkomunikasi?",
+        "text": "Neuron menghantarkan impuls listrik sepanjang akson. Ketika sinyal mencapai ujung akson, zat kimia yang disebut neurotransmiter dapat dilepaskan ke celah sinapsis untuk menyampaikan pesan kepada neuron atau sel target lainnya."
+      },
+      {
+        "slide": 4,
+        "title": "Peran Neuron dalam Kehidupan",
+        "text": "Komunikasi antar-neuron memungkinkan manusia berpikir, bergerak, belajar, dan merasakan berbagai emosi. Gangguan sistem saraf dapat memengaruhi fungsi tubuh maupun kognitif. Jika mengalami gejala neurologis yang mengganggu, konsultasikan dengan dokter. Penjelasan mengenai neuron bukan dasar untuk mendiagnosis penyakit sendiri."
+      }
+    ],
+    "glossary": {
+      "Neuron": "Sel saraf yang menerima dan menghantarkan informasi.",
+      "Dendrit": "Bagian neuron yang menerima sinyal dari sel lain.",
+      "Akson": "Bagian neuron yang menghantarkan impuls menuju sel target.",
+      "Mielin": "Lapisan isolasi yang menyelubungi sebagian akson dan membantu mempercepat penghantaran impuls.",
+      "Neurotransmiter": "Zat kimia yang membantu komunikasi antar-neuron.",
+      "Sinapsis": "Tempat komunikasi antara neuron dan sel target."
+    },
+    "references": [
+      {
+        "title": "OpenStax Anatomy and Physiology 2e — Nervous Tissue",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-2-nervous-tissue"
+      },
+      {
+        "title": "National Institute of Neurological Disorders and Stroke",
+        "url": "https://www.ninds.nih.gov/"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "title": "Hubungan Otak dan Memori",
+    "slug": "hubungan-otak-dan-memori",
+    "category_slug": "neuropsychology",
+    "content": [
+      {
+        "slide": 1,
+        "title": "Bagaimana Otak Menyimpan Ingatan?",
+        "text": "Memori merupakan kemampuan untuk menerima, menyimpan, dan mengambil kembali informasi. Proses ini melibatkan aktivitas berbagai jaringan otak, bukan hanya satu bagian tertentu."
+      },
+      {
+        "slide": 2,
+        "title": "Peran Hipokampus",
+        "text": "Hipokampus merupakan struktur di bagian dalam lobus temporal yang berperan penting dalam pembentukan memori baru, terutama memori deklaratif. Struktur ini membantu proses pengorganisasian informasi agar dapat disimpan dalam jangka panjang."
+      },
+      {
+        "slide": 3,
+        "title": "Konsolidasi Memori",
+        "text": "Konsolidasi memori adalah proses ketika ingatan menjadi lebih stabil setelah informasi dipelajari. Proses ini melibatkan perubahan koneksi antar-neuron dan interaksi berbagai wilayah otak. Tidur juga berperan dalam mendukung konsolidasi memori."
+      },
+      {
+        "slide": 4,
+        "title": "Memori dan Kesehatan Otak",
+        "text": "Kemampuan mengingat dipengaruhi oleh berbagai faktor seperti tidur, perhatian, usia, kondisi kesehatan, dan pengalaman. Jika mengalami penurunan memori yang menetap atau mengganggu aktivitas sehari-hari, konsultasikan dengan dokter atau tenaga kesehatan profesional. Kesulitan mengingat sesekali tidak otomatis menunjukkan penyakit neurologis."
+      }
+    ],
+    "glossary": {
+      "Memori": "Kemampuan untuk menyimpan dan mengambil kembali informasi.",
+      "Hipokampus": "Struktur otak yang berperan penting dalam pembentukan memori baru.",
+      "Konsolidasi memori": "Proses menstabilkan informasi yang telah dipelajari menjadi ingatan yang lebih tahan lama.",
+      "Memori deklaratif": "Memori mengenai fakta dan peristiwa yang dapat diungkapkan secara sadar."
+    },
+    "references": [
+      {
+        "title": "OpenStax Psychology 2e — How Memory Functions",
+        "url": "https://openstax.org/books/psychology-2e/pages/8-1-how-memory-functions"
+      },
+      {
+        "title": "National Institute of Neurological Disorders and Stroke — Brain Basics",
+        "url": "https://www.ninds.nih.gov/health-information/public-education/brain-basics"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "title": "Hubungan Otak dan Emosi",
+    "slug": "hubungan-otak-dan-emosi",
+    "category_slug": "neuropsychology",
+    "content": [
+      {
+        "slide": 1,
+        "title": "Bagaimana Otak Memproses Emosi?",
+        "text": "Emosi merupakan respons kompleks yang melibatkan proses otak, perubahan fisiologis, pengalaman pribadi, dan interpretasi terhadap lingkungan. Otak membantu manusia mengenali situasi, memberikan makna, serta menghasilkan respons emosional."
+      },
+      {
+        "slide": 2,
+        "title": "Peran Amigdala",
+        "text": "Amigdala merupakan sekumpulan struktur di bagian dalam otak yang berperan dalam pemrosesan informasi emosional, terutama yang berkaitan dengan ancaman dan pembelajaran emosional. Namun, amigdala bukan satu-satunya pusat pengendali emosi."
+      },
+      {
+        "slide": 3,
+        "title": "Peran Korteks Prefrontal",
+        "text": "Korteks prefrontal terlibat dalam perencanaan, pengambilan keputusan, dan pengaturan respons emosional. Wilayah ini berinteraksi dengan berbagai bagian otak untuk membantu seseorang mempertimbangkan situasi dan mengendalikan tindakan."
+      },
+      {
+        "slide": 4,
+        "title": "Memahami Emosi dan Kesehatan Otak",
+        "text": "Pengalaman emosional terbentuk melalui kerja sama berbagai jaringan otak dan dipengaruhi pula oleh pengalaman serta lingkungan. Jika perubahan emosi berlangsung ekstrem, menetap, atau mengganggu aktivitas sehari-hari, konsultasikan dengan psikolog klinis atau psikiater. Jangan menyimpulkan adanya gangguan psikologis hanya berdasarkan satu jenis emosi."
+      }
+    ],
+    "glossary": {
+      "Emosi": "Respons kompleks yang melibatkan pengalaman subjektif, proses fisiologis, dan ekspresi perilaku.",
+      "Amigdala": "Struktur otak yang berperan dalam pemrosesan informasi emosional dan pembelajaran terkait emosi.",
+      "Korteks prefrontal": "Bagian korteks otak yang berperan dalam perencanaan, pengambilan keputusan, dan regulasi perilaku.",
+      "Regulasi emosi": "Proses mengelola dan menyesuaikan respons emosional terhadap situasi."
+    },
+    "references": [
+      {
+        "title": "OpenStax Psychology 2e — Emotion",
+        "url": "https://openstax.org/books/psychology-2e/pages/10-introduction"
+      },
+      {
+        "title": "National Institute of Mental Health — Brain Basics",
+        "url": "https://www.nimh.nih.gov/health"
+      }
+    ],
+    "status": "published"
+  }
+]

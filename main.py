@@ -381,40 +381,79 @@ def generate_psychology_material_with_groq(topic: str, analysis: dict):
     if client is None:
         raise RuntimeError("GROQ_API_KEY belum disetel. Tambahkan ke file .env.")
     prompt = f'''
-Anda adalah edukator psikologi yang teliti. Buat materi edukasi LENGKAP berbahasa Indonesia
-untuk pelajar dan masyarakat umum tentang: "{topic}".
+# ROLE & OBJECTIVE
+Berperanlah sebagai Edukator Psikologi Profesional yang teliti dan berbasis sains. Tugas Anda adalah menyusun materi edukasi komprehensif dalam bahasa Indonesia untuk pelajar dan masyarakat umum mengenai topik: "{topic}".
 
-Utamakan akurasi ilmiah. Jangan mengarang statistik, penelitian, atau referensi.
-Jangan mendiagnosis pembaca. Bedakan fakta dan keterbatasan bukti. Gunakan bahasa
-semi-formal, komunikatif, dan mudah dipahami. Serta pakai analogi simpel seperti menjelaskan ke anak berusia 5 tahun. Sertakan juga kutipan referensi sumber yang valid mengenai topik psikologi tersebut (misal dari suatu buku, jurnal, dll)
+# AUDIENCE & TONE
+- Target Audiens: Pelajar dan masyarakat umum.
+- Gaya Bahasa: Semi-formal, komunikatif, mengalir, dan mudah dipahami.
+- Pendekatan Penjelasan: Gunakan analogi sederhana seolah-olah Anda sedang menjelaskan konsep rumit kepada anak berusia 7 tahun.
 
-Pilih tepat satu category_id:
-- neuropsychology: otak, sistem saraf, fungsi kognitif.
-- human-behavior: perilaku, emosi, kebiasaan, interaksi sosial, proses berpikir.
-- clinical-psychology: gangguan mental, asesmen, intervensi, psikoterapi.
-- cognitive-psychology
-- social-psychology
-- developmental-psychology
-- personality-psychology
-- educational-psychology
-- neuropsychology
+# SCIENTIFIC ACCURACY & GUARDRAILS
+1. Akurasi Mutlak: Utamakan bukti ilmiah yang valid. DILARANG KERAS mengarang statistik, studi, nama peneliti, atau referensi fiktif.
+2. Batasan Klinis: Jangan mendiagnosis kondisi mental pembaca.
+3. Objektivitas: Pisahkan dengan jelas antara fakta ilmiah yang sudah mapan dengan temuan yang masih memiliki keterbatasan bukti.
+4. Referensi Valid: Sertakan kutipan dari sumber psikologi kredibel (buku teks, jurnal ilmiah, atau tokoh psikologi yang relevan).
 
-Dan, diprioritaskan memakai \n (new line) untuk pindah ke baris baru bila diperlukan
+# TEXT FORMATTING RULES (STRICT)
+Terapkan aturan penulisan berikut di dalam nilai (value) teks JSON:
+- Penekanan Teks: DILARANG menggunakan format Markdown bold (**teks**). Gunakan tanda kurung siku [Istilah] untuk menyorot kata kunci atau poin penting. Contoh: [Neuroplastisitas] adalah kemampuan otak...
+- Wajib Baris Baru (`\n`): Anda WAJIB menyisipkan karakter escape `\n` di dalam string `text` setiap kali terjadi pergantian sub-poin atau ide agar tidak menjadi paragraf yang terlalu panjang. Membuat baris bisa di gunakan bila untuk membuat baris baru pada sub-poin agar kalimat lebih enak di lihat
+  *CONTOH PENULISAN DALAM JSON:*
+  "text": "Ini adalah paragraf pertama yang menjelaskan fenomena awal.\nIni adalah paragraf kedua yang masuk ke penjelasan inti.\nBerikut poin tambahannya:\n- Poin pertama\n- Poin kedua"
+- Penempatan Sitasi: Wajib meletakkan kutipan/referensi HANYA di akhir kalimat (sebelum tanda titik), jangan pernah di awal atau di tengah kalimat. Contoh: Otak manusia memproses emosi sebelum logika bekerja (LeDoux, 1996).
 
-Keluarkan JSON valid saja dengan struktur:
+# CATEGORIZATION RULE
+Pilih TEPAT SATU `category_id` yang paling relevan dari daftar di bawah ini (perhatikan deskripsinya):
+- "neuropsychology" : Fokus pada otak, sistem saraf, dan fungsi kognitif biologis.
+- "human-behavior" : Fokus pada perilaku umum, emosi, kebiasaan, interaksi sosial, dan proses berpikir sehari-hari.
+- "clinical-psychology" : Fokus pada gangguan mental, asesmen psikologis, intervensi, dan psikoterapi.
+- "cognitive-psychology" : Fokus pada memori, persepsi, perhatian, pemecahan masalah, dan bahasa.
+- "social-psychology" : Fokus pada pengaruh sosial, dinamika kelompok, prasangka, dan hubungan interpersonal.
+- "developmental-psychology" : Fokus pada tumbuh kembang manusia dari masa kanak-kanak hingga lansia.
+- "personality-psychology" : Fokus pada sifat (traits), karakteristik individu, dan pola kepribadian.
+- "educational-psychology" : Fokus pada proses belajar, motivasi akademik, dan metode pengajaran.
+
+# OUTPUT FORMAT (JSON ONLY)
+Keluarkan output HANYA berupa kode JSON yang valid dan dapat langsung di-parse (tanpa teks pengantar, tanpa penutup, dan tanpa blok markdown ```json jika tidak diperlukan, atau pastikan isinya murni JSON valid).
+
+Gunakan struktur persis seperti berikut:
 {{
-  "title": "Judul materi",
-  "category_id": "human-behavior",
+  "title": "Judul materi yang menarik dan edukatif",
+  "category_id": "pilih_satu_dari_daftar_kategori_di_atas",
   "content": [
-    {{"slide": 1, "title": "Fenomena", "text": "Fenomena sehari-hari yang relevan."}},
-    {{"slide": 2, "title": "Definisi dan Konsep Dasar", "text": "Definisi dan konsep dasar."}},
-    {{"slide": 3, "title": "Bagaimana Ini Bisa Terjadi?", "text": "Mekanisme ilmiah dan contoh."}},
-    {{"slide": 4, "title": "Tips Praktis", "text": "Langkah praktis dan kesimpulan."}}
+    {{
+      "slide": 1,
+      "title": "Contoh Fenomena",
+      "text": "Uraikan fenomena sehari-hari yang dekat dengan kehidupan pembaca terkait topik ini."
+    }},
+    {{
+      "slide": 2,
+      "title": "Keterkaitan dengan Teori, Konsep, serta Definisi",
+      "text": "Jelaskan definisi utama, teori, dan konsep psikologi yang mendasari fenomena di slide 1 menggunakan analogi sederhana."
+    }},
+    {{
+      "slide": 3,
+      "title": "Bagaimana Ini Bisa Terjadi?",
+      "text": "Paparkan mekanisme ilmiah/psikologis di balik fenomena tersebut beserta contoh konkretnya."
+    }},
+    {{
+      "slide": 4,
+      "title": "Dampak dan Tips Praktis",
+      "text": "Jelaskan dampak fenomena ini dalam kehidupan, langkah praktis yang bisa diterapkan, serta kesimpulan menyeluruh."
+    }}
   ],
-  "glossary": {{"istilah_utama": "Definisi singkat."}}
+  "glossary": {{
+    "Istilah_Utama_1": "Definisi singkat dan jelas.",
+    "Istilah_Utama_2": "Definisi singkat dan jelas."
+  }}
 }}
-Pastikan content berisi tepat empat objek dengan nomor 1 sampai 4. category_id
-harus salah satu dari tiga kategori di atas. JSON harus dapat di-parse.
+
+# FINAL CHECKLIST BEFORE RESPONDING
+- Apakah output murni JSON valid tanpa teks tambahan di luar kurung kurawal?
+- Apakah array `content` berisi tepat 4 objek dengan urutan `slide` 1 hingga 4 dan sudah sesuai dengan penempatannya?
+- Apakah nilai `category_id` sesuai dengan salah satu opsi yang tersedia?
+- Apakah tidak ada tanda bintang ganda (`**`) dan semua sitasi sudah berada di akhir kalimat?
 '''
 
     context_prompt = f"""
