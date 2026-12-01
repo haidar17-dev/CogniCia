@@ -1,0 +1,137 @@
+
+{% extends "base.html" %}
+
+{% block title %}
+    Home | CogniCia
+{% endblock %}
+
+{% block content %}
+<main class="page-shell">
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div>
+            <div class="eyebrow">
+                A little library of the human mind
+            </div>
+
+            <h1>
+                Ruang Literasi<br>
+                <em>dalam memahami manusia.</em>
+            </h1>
+
+            <div class="gold-rule"></div>
+
+            <p class="lead">
+                Ruang baca psikologi yang disusun agar konsep ilmiah terasa lebih dekat, jernih, dan mudah dipahami dalam kehidupan sehari-hari.
+            </p>
+
+            <div style="display: flex; gap: 12px; flex-wrap: wrap; margin-top: 28px;">
+                <a class="btn" href="/materials">
+                    Jelajahi Materi ↗
+                </a>
+
+                <a class="btn btn-outline" href="/explore">
+                    Cari Topik
+                </a>
+            </div>
+
+            <div class="stat-row">
+                <div class="stat">
+                    <strong>{{ article_count }}</strong>
+                    <span>Materi tersimpan</span>
+                </div>
+
+                <div class="stat">
+                    <strong>3+</strong>
+                    <span>Rumpun psikologi</span>
+                </div>
+            </div>
+        </div>
+
+        <aside class="hero-art">
+            <div class="eyebrow" style="color: var(--gold);">
+                THE HUMAN MIND
+            </div>
+            <div class="big-mark">Ψ</div>
+            <p>
+                “Mengenali cara kita berpikir adalah langkah awal untuk memahami cara kita bertindak.”
+            </p>
+        </aside>
+    </section>
+
+
+    <!-- Category Section -->
+    <div class="section-head">
+        <div>
+            <div class="eyebrow">
+                The collection
+            </div>
+
+            <h2>
+                Mulai dari sebuah kategori
+            </h2>
+        </div>
+
+        <a class="text-link" href="/materials">
+            Lihat semua materi ↗
+        </a>
+    </div>
+
+    <section class="grid">
+        {% for cat in categories %}
+            <article class="paper-card">
+                <div class="card-kicker">
+                    Kategori 0{{ loop.index }}
+                </div>
+
+                <h3>
+                    {{ cat.name }}
+                </h3>
+
+                <p>
+                    {{ cat.description }}
+                </p>
+
+                <a class="text-link" href="/materials">
+                    Jelajahi kategori ↗
+                </a>
+            </article>
+        {% else %}
+            <div class="empty-state">
+                Kategori belum tersedia pada database.
+            </div>
+        {% endfor %}
+    </section>
+
+
+    <!-- Search Section -->
+    <section class="search-panel" style="margin-top: 58px;">
+        <div class="eyebrow" style="color: var(--gold);">
+            Curiosity starts here
+        </div>
+
+        <h2>
+            Ada hal yang ingin kamu pahami?
+        </h2>
+
+        <p style="color: #c9c1b4;">
+            Cari istilah psikologi atau fenomena sehari-hari. Topik baru akan dibuat jika belum tersedia.
+        </p>
+
+        <form class="search-form" action="/search" method="post">
+            <input
+                name="query"
+                type="text"
+                placeholder="Contoh: Zeigarnik Effect, overthinking, memori..."
+                required
+            >
+
+            <button type="submit">
+                Cari Topik dengan AI ↗
+            </button>
+        </form>
+    </section>
+
+</main>
+{% endblock %}

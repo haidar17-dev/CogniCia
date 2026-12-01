@@ -1,0 +1,421 @@
+{% extends "base.html" %}
+
+{% block title %}Mode Baca | CogniCia{% endblock %}
+
+{% block head %}
+<style>
+.library-shell {
+    max-width: 1450px;
+    margin: auto;
+    padding: 45px 30px 70px;
+}
+
+.library-hero {
+    max-width: 760px;
+    margin-bottom: 35px;
+}
+
+.library-hero h1 {
+    font-size: clamp(2.2rem, 5vw, 4rem);
+    line-height: 1.08;
+    margin: 12px 0;
+}
+
+.library-hero h1 em {
+    font-style: italic;
+    color: var(--accent, #b38a50);
+}
+
+.library-hero p {
+    max-width: 620px;
+    line-height: 1.8;
+    opacity: .75;
+}
+
+.library-search {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    max-width: 650px;
+    padding: 14px 18px;
+    margin-top: 25px;
+    border: 1px solid var(--border, #ddd);
+    border-radius: 12px;
+    background: var(--paper, #fff);
+}
+
+.library-search input {
+    width: 100%;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+}
+
+.category-section {
+    margin-top: 45px;
+}
+
+.section-heading {
+    margin-bottom: 18px;
+}
+
+.section-heading h2 {
+    font-size: 1.45rem;
+    margin: 0 0 5px;
+}
+
+.section-heading p {
+    opacity: .65;
+    font-size: .9rem;
+}
+
+.category-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.category-filter {
+    border: 1px solid var(--border, #ddd);
+    background: transparent;
+    color: inherit;
+    padding: 10px 16px;
+    border-radius: 30px;
+    cursor: pointer;
+    font: inherit;
+    font-size: .88rem;
+    transition: .2s ease;
+}
+
+.category-filter:hover,
+.category-filter.active {
+    background: var(--ink, #28251f);
+    color: var(--paper, #fff);
+    border-color: var(--ink, #28251f);
+}
+
+.article-section {
+    margin-top: 50px;
+}
+
+.article-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.library-card {
+    display: flex;
+    flex-direction: column;
+    min-height: 245px;
+    padding: 24px;
+    border: 1px solid var(--border, #ddd);
+    border-radius: 14px;
+    background: var(--paper, #fff);
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.library-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(0,0,0,.06);
+}
+
+.library-card[hidden] {
+    display: none !important;
+}
+
+.card-category {
+    font-size: .75rem;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    opacity: .65;
+    margin-bottom: 14px;
+}
+
+.library-card h3 {
+    font-size: 1.2rem;
+    line-height: 1.4;
+    margin: 0 0 12px;
+}
+
+.library-card p {
+    font-size: .9rem;
+    line-height: 1.7;
+    opacity: .7;
+    margin: 0 0 22px;
+}
+
+.library-card .btn {
+    margin-top: auto;
+    align-self: flex-start;
+}
+
+.library-empty {
+    display: none;
+    padding: 35px;
+    text-align: center;
+    border: 1px dashed var(--border, #ddd);
+    border-radius: 12px;
+    opacity: .7;
+}
+
+.library-actions {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+#loadMoreArticles {
+    border: 1px solid var(--border, #ddd);
+    background: transparent;
+    color: inherit;
+    border-radius: 30px;
+    padding: 12px 24px;
+    cursor: pointer;
+    font: inherit;
+}
+
+#loadMoreArticles:hover {
+    background: var(--ink, #28251f);
+    color: var(--paper, #fff);
+}
+
+@media (max-width: 1000px) {
+    .article-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 650px) {
+    .library-shell {
+        padding: 30px 16px 50px;
+    }
+
+    .article-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .library-card {
+        min-height: 210px;
+    }
+
+    .category-list {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        padding-bottom: 8px;
+    }
+
+    .category-filter {
+        flex-shrink: 0;
+    }
+}
+</style>
+{% endblock %}
+
+{% block content %}
+<main class="library-shell">
+
+    <header class="library-hero">
+        <div class="eyebrow">COGNICIA · READING LIBRARY</div>
+
+        <h1>
+            Jelajahi dunia psikologi.<br>
+            <em>Pahami diri dan manusia.</em>
+        </h1>
+
+        <p>
+            Temukan pengetahuan tentang pikiran, perilaku, emosi,
+            dan kehidupan manusia melalui materi psikologi
+            yang mudah dipahami dan berbasis referensi.
+        </p>
+
+        <div class="library-search">
+            <span aria-hidden="true">⌕</span>
+            <input
+                type="search"
+                id="articleSearch"
+                placeholder="Cari artikel atau topik psikologi..."
+                autocomplete="off"
+                aria-label="Cari artikel"
+            >
+        </div>
+    </header>
+
+    <section class="category-section">
+        <div class="section-heading">
+            <h2>Jelajahi kategori</h2>
+            <p>Pilih bidang yang ingin kamu pelajari.</p>
+        </div>
+
+        <div class="category-list" id="categoryFilters">
+            <button
+                type="button"
+                class="category-filter active"
+                data-category="all"
+            >
+                Semua kategori
+            </button>
+
+            {% for category in categories %}
+            <button
+                type="button"
+                class="category-filter"
+                data-category="{{ category.slug }}"
+            >
+                {{ category.name }}
+            </button>
+            {% endfor %}
+        </div>
+    </section>
+
+    <section class="article-section">
+        <div class="section-heading">
+            <h2 id="articleHeading">Semua artikel</h2>
+            <p id="articleCount">
+                {{ articles|length }} materi tersedia
+            </p>
+        </div>
+
+        <div class="article-grid" id="articleGrid">
+
+            {% for category in categories %}
+                {% for art in category.articles %}
+                <article
+                    class="library-card"
+                    data-category="{{ category.slug }}"
+                    data-title="{{ art.title|lower }}"
+                    data-category-name="{{ category.name|lower }}"
+                    {% if loop.index > 8 %}data-paginated="true"{% endif %}
+                >
+                    <div class="card-category">
+                        {{ category.name }}
+                    </div>
+
+                    <h3>{{ art.title }}</h3>
+
+                    <p>
+                        Pelajari konsep dan fenomena psikologi
+                        melalui pembahasan yang disusun secara
+                        bertahap dan mudah dipahami.
+                    </p>
+
+                    <a class="btn" href="/reader/{{ art.slug }}">
+                        Mulai membaca ↗
+                    </a>
+                </article>
+                {% endfor %}
+            {% endfor %}
+
+        </div>
+
+        <div class="library-empty" id="emptyState">
+            Tidak ada artikel yang cocok dengan pencarianmu.
+        </div>
+
+        <div class="library-actions">
+            <button type="button" id="loadMoreArticles">
+                Muat artikel lainnya ↓
+            </button>
+        </div>
+    </section>
+
+</main>
+{% endblock %}
+
+{% block scripts %}
+<script>
+(() => {
+    const searchInput = document.getElementById("articleSearch");
+    const cards = [...document.querySelectorAll(".library-card")];
+    const filters = [...document.querySelectorAll(".category-filter")];
+    const loadMore = document.getElementById("loadMoreArticles");
+    const emptyState = document.getElementById("emptyState");
+    const articleCount = document.getElementById("articleCount");
+    const articleHeading = document.getElementById("articleHeading");
+
+    const PAGE_SIZE = 8;
+
+    let activeCategory = "all";
+    let visibleLimit = PAGE_SIZE;
+    let searchQuery = "";
+
+    function updateArticles() {
+        const matchingCards = cards.filter(card => {
+            const categoryMatch =
+                activeCategory === "all" ||
+                card.dataset.category === activeCategory;
+
+            const searchableText =
+                (card.dataset.title || "") + " " +
+                (card.dataset.categoryName || "");
+
+            const searchMatch = searchableText.includes(searchQuery);
+
+            return categoryMatch && searchMatch;
+        });
+
+        cards.forEach(card => {
+            card.hidden = true;
+        });
+
+        matchingCards.forEach((card, index) => {
+            card.hidden = index >= visibleLimit;
+        });
+
+        const visibleCount = Math.min(
+            matchingCards.length,
+            visibleLimit
+        );
+
+        articleCount.textContent =
+            `${matchingCards.length} materi tersedia`;
+
+        emptyState.style.display =
+            matchingCards.length === 0 ? "block" : "none";
+
+        loadMore.style.display =
+            matchingCards.length > visibleLimit ? "inline-block" : "none";
+
+        const selectedFilter = filters.find(
+            filter => filter.dataset.category === activeCategory
+        );
+
+        articleHeading.textContent =
+            activeCategory === "all"
+                ? "Semua artikel"
+                : selectedFilter
+                    ? selectedFilter.textContent.trim()
+                    : "Artikel";
+
+        loadMore.disabled = visibleCount >= matchingCards.length;
+    }
+
+    filters.forEach(filter => {
+        filter.addEventListener("click", () => {
+            activeCategory = filter.dataset.category;
+            visibleLimit = PAGE_SIZE;
+
+            filters.forEach(item => item.classList.remove("active"));
+            filter.classList.add("active");
+
+            updateArticles();
+        });
+    });
+
+    searchInput.addEventListener("input", () => {
+        searchQuery = searchInput.value.trim().toLowerCase();
+        visibleLimit = PAGE_SIZE;
+        updateArticles();
+    });
+
+    loadMore.addEventListener("click", () => {
+        visibleLimit += PAGE_SIZE;
+        updateArticles();
+    });
+
+    updateArticles();
+})();
+</script>
+{% endblock %}

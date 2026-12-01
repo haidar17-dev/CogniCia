@@ -1,0 +1,697 @@
+{% extends "base.html" %}
+
+{% block title %}{{ active_article.title }} | CogniCia{% endblock %}
+
+{% block head %}
+<style>
+.reader-shell {
+    max-width: 1450px;
+    margin: auto;
+    padding: 25px 30px 70px;
+}
+
+.reader-progress {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    height: 4px;
+    background: var(--border, #ddd);
+    margin: 0 -30px 30px;
+}
+
+.reader-progress-bar {
+    height: 100%;
+    width: 0%;
+    background: var(--accent, #b38a50);
+    transition: width .15s linear;
+}
+
+.reader-header {
+    max-width: 850px;
+    margin: 0 auto 45px;
+}
+
+.reader-back {
+    display: inline-block;
+    margin-bottom: 28px;
+}
+
+.reader-header h1 {
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    line-height: 1.15;
+    margin: 12px 0 18px;
+}
+
+.reader-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    font-size: .85rem;
+    opacity: .65;
+}
+
+.reader-layout {
+    display: grid;
+    grid-template-columns: 230px minmax(0, 760px);
+    justify-content: center;
+    align-items: start;
+    gap: 55px;
+}
+
+.reader-toc {
+    position: sticky;
+    top: 35px;
+    padding: 20px 0;
+}
+
+.reader-toc h3 {
+    font-size: .8rem;
+    text-transform: uppercase;
+    letter-spacing: .1em;
+    opacity: .6;
+    margin-bottom: 18px;
+}
+
+.reader-toc a {
+    display: block;
+    padding: 10px 13px;
+    margin-bottom: 5px;
+    border-left: 2px solid var(--border, #ddd);
+    text-decoration: none;
+    color: inherit;
+    opacity: .6;
+    font-size: .88rem;
+    line-height: 1.5;
+    transition: .2s ease;
+}
+
+.reader-toc a.active {
+    border-left-color: var(--accent, #b38a50);
+    opacity: 1;
+    font-weight: 600;
+}
+
+.reader-content {
+    min-width: 0;
+}
+
+.reader-section {
+    padding: 0 0 55px;
+    margin-bottom: 45px;
+    border-bottom: 1px solid var(--border, #ddd);
+    scroll-margin-top: 35px;
+}
+
+.reader-section-number {
+    font-size: .75rem;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    opacity: .55;
+    margin-bottom: 15px;
+}
+
+.reader-section h2 {
+    font-size: clamp(1.5rem, 3vw, 2.2rem);
+    line-height: 1.3;
+    margin: 0 0 25px;
+}
+
+.reader-section p {
+    font-size: 1.05rem;
+    line-height: 1.95;
+    margin: 0;
+    opacity: .88;
+    white-space: pre-line;
+}
+
+.reader-glossary {
+    padding: 30px;
+    margin: 40px 0;
+    border: 1px solid var(--border, #ddd);
+    border-radius: 14px;
+    background: var(--paper, #fff);
+}
+
+.reader-glossary h2 {
+    margin: 8px 0 22px;
+}
+
+.glossary-item {
+    padding: 15px 0;
+    border-bottom: 1px solid var(--border, #ddd);
+    line-height: 1.7;
+}
+
+.glossary-item:last-child {
+    border-bottom: 0;
+}
+
+.recall-section {
+    margin-top: 55px;
+}
+
+.recall-section > h2 {
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+
+.recall-intro {
+    line-height: 1.8;
+    opacity: .7;
+    margin-bottom: 25px;
+}
+
+.recall-item {
+    border: 1px solid var(--border, #ddd);
+    border-radius: 12px;
+    margin-bottom: 12px;
+    background: var(--paper, #fff);
+}
+
+.recall-item summary {
+    cursor: pointer;
+    padding: 18px 20px;
+    font-weight: 600;
+    line-height: 1.6;
+}
+
+.recall-answer {
+    padding: 0 20px 20px;
+    line-height: 1.8;
+    opacity: .8;
+}
+
+.reader-finish {
+    margin-top: 55px;
+    padding: 30px;
+    border-radius: 14px;
+    background: var(--paper, #fff);
+    border: 1px solid var(--border, #ddd);
+    text-align: center;
+}
+
+.reader-finish h2 {
+    margin: 0 0 10px;
+}
+
+.reader-finish p {
+    opacity: .7;
+    line-height: 1.7;
+}
+
+.reader-finish a {
+    display: inline-block;
+    margin-top: 12px;
+}
+
+/* Reflection Space */
+.reflection-section {
+    margin-top: 55px;
+    padding: 30px;
+    border: 1px solid var(--border, #ddd);
+    border-radius: 14px;
+    background: var(--paper, #fff);
+}
+
+.reflection-section h2 {
+    font-size: 1.8rem;
+    margin: 8px 0 10px;
+}
+
+.reflection-intro {
+    line-height: 1.8;
+    opacity: .7;
+    margin-bottom: 22px;
+}
+
+.reflection-textarea {
+    width: 100%;
+    min-height: 260px;
+    padding: 18px;
+    resize: vertical;
+    border: 1px solid var(--border, #ddd);
+    border-radius: 10px;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    font-size: .98rem;
+    line-height: 1.8;
+    outline: none;
+    transition: border-color .2s ease;
+}
+
+.reflection-textarea:focus {
+    border-color: var(--accent, #b38a50);
+}
+
+.reflection-textarea::placeholder {
+    opacity: .45;
+}
+
+.reflection-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 16px;
+}
+
+.reflection-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.reflection-status {
+    font-size: .85rem;
+    opacity: .65;
+    line-height: 1.6;
+}
+
+.reflection-message {
+    margin-top: 15px;
+    font-size: .9rem;
+    line-height: 1.6;
+    color: var(--accent, #b38a50);
+}
+
+@media (max-width: 600px) {
+    .reflection-section {
+        padding: 22px;
+    }
+
+    .reflection-actions {
+        align-items: flex-start;
+    }
+
+    .reflection-buttons {
+        width: 100%;
+    }
+}
+
+@media (max-width: 900px) {
+    .reader-layout {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .reader-toc {
+        position: static;
+        padding: 10px 0 20px;
+        overflow: hidden;
+    }
+
+    .reader-toc h3 {
+        margin-bottom: 10px;
+    }
+
+    .reader-toc nav {
+        display: flex;
+        overflow-x: auto;
+        gap: 8px;
+        padding-bottom: 8px;
+    }
+
+    .reader-toc a {
+        flex-shrink: 0;
+        border-left: 0;
+        border-bottom: 2px solid var(--border, #ddd);
+        padding: 9px 12px;
+        margin: 0;
+    }
+
+    .reader-toc a.active {
+        border-bottom-color: var(--accent, #b38a50);
+    }
+}
+
+@media (max-width: 600px) {
+    .reader-shell {
+        padding: 15px 16px 50px;
+    }
+
+    .reader-progress {
+        margin-left: -16px;
+        margin-right: -16px;
+    }
+
+    .reader-header {
+        margin-bottom: 25px;
+    }
+
+    .reader-section {
+        padding-bottom: 35px;
+        margin-bottom: 35px;
+    }
+
+    .reader-section p {
+        font-size: 1rem;
+    }
+
+    .reader-glossary,
+    .reader-finish {
+        padding: 22px;
+    }
+}
+</style>
+{% endblock %}
+
+{% block content %}
+<main class="reader-shell">
+
+    <div class="reader-progress">
+        <div class="reader-progress-bar" id="progressBar"></div>
+    </div>
+
+    <header class="reader-header">
+
+        <a class="text-link reader-back" href="/reader">
+            ← Kembali ke perpustakaan
+        </a>
+
+        <div class="eyebrow">MODE BACA</div>
+
+        <h1>{{ active_article.title }}</h1>
+
+        <div class="reader-meta">
+            <span>{{ active_article.content_json|length }} bagian</span>
+            <span>·</span>
+            <span>Materi edukasi psikologi</span>
+        </div>
+
+    </header>
+    {% if show_consultation_notice %}
+        <div class="consultation-notice" role="note">
+            <div class="consultation-notice-icon">ⓘ</div>
+
+            <div>
+                <h3>Catatan Penting: Informasi Edukatif</h3>
+
+                <p>
+                    Materi ini disajikan untuk tujuan edukasi dan peningkatan
+                    literasi psikologi. Informasi di dalamnya bukan pengganti
+                    diagnosis, pemeriksaan, maupun konsultasi dengan tenaga
+                    profesional kesehatan mental.
+                    <br><br>
+                    Jika Anda mengalami kesulitan psikologis yang mengganggu
+                    kehidupan sehari-hari, pertimbangkan untuk berkonsultasi
+                    dengan psikolog atau psikiater.
+                </p>
+            </div>
+        </div>
+    {% endif %}
+    <div class="reader-layout">
+
+        <aside class="reader-toc">
+            <h3>Dalam artikel ini</h3>
+
+            <nav id="readerToc">
+                {% for slide in active_article.content_json %}
+                <a href="#section-{{ loop.index }}"
+                   data-section="section-{{ loop.index }}">
+                    {{ "%02d"|format(loop.index) }}.
+                    {{ slide.title }}
+                </a>
+                {% endfor %}
+
+                {% if active_article.glossary %}
+                <a href="#glossary" data-section="glossary">
+                    Istilah penting
+                </a>
+                {% endif %}
+
+                <a href="#active-recall" data-section="active-recall">
+                    Uji pemahaman
+                </a>
+                <a href="#reflection-space" data-section="reflection-space">
+                    Ruang refleksi
+                </a>
+            </nav>
+        </aside>
+
+        <article class="reader-content">
+
+            {% for slide in active_article.content_json %}
+            <section
+                class="reader-section"
+                id="section-{{ loop.index }}"
+                data-reader-section
+            >
+                <div class="reader-section-number">
+                    BAGIAN {{ "%02d"|format(loop.index) }}
+                    / {{ active_article.content_json|length }}
+                </div>
+
+                <h2>{{ slide.title }}</h2>
+
+                <p>{{ slide.text }}</p>
+            </section>
+            {% endfor %}
+
+            {% if active_article.glossary %}
+            <section
+                class="reader-glossary"
+                id="glossary"
+                data-reader-section
+            >
+                <div class="eyebrow">GLOSSARY</div>
+                <h2>Istilah penting</h2>
+
+                {% for term, definition in active_article.glossary.items() %}
+                <div class="glossary-item">
+                    <strong>{{ term|replace("_", " ")|title }}</strong>
+                    <div>{{ definition }}</div>
+                </div>
+                {% endfor %}
+            </section>
+            {% endif %}
+
+            <section
+                class="recall-section"
+                id="active-recall"
+                data-reader-section
+            >
+                <div class="eyebrow">ACTIVE RECALL</div>
+                <h2>Uji pemahamanmu</h2>
+
+                <p class="recall-intro">
+                    Coba ingat kembali materi yang sudah kamu baca
+                    sebelum membuka jawaban. Tidak perlu menghafal
+                    setiap kalimat; fokuslah pada gagasan utamanya.
+                </p>
+
+                {% for slide in active_article.content_json %}
+                <details class="recall-item">
+                    <summary>
+                        Apa gagasan utama dari bagian
+                        "{{ slide.title }}"?
+                    </summary>
+
+                    <div class="recall-answer">
+                        {{ slide.text }}
+                    </div>
+                </details>
+                {% endfor %}
+            </section>
+
+            <section
+                class="reflection-section"
+                id="reflection-space"
+                data-reader-section
+            >
+                <div class="eyebrow">REFLECTION SPACE</div>
+
+                <h2>Ruang untuk berpikir.</h2>
+
+                <p class="reflection-intro">
+                    Tidak semua pemikiran harus memiliki struktur.
+                    Tuliskan apa pun yang sedang kamu pikirkan:
+                    ide, pengalaman, pengamatan, pertanyaan,
+                    atau pemahaman yang baru kamu peroleh.
+                </p>
+
+                <textarea
+                    id="reflectionNotes"
+                    class="reflection-textarea"
+                    placeholder="Mulai tuliskan pemikiranmu di sini..."
+                    aria-label="Catatan refleksi pribadi"
+                ></textarea>
+
+                <div class="reflection-actions">
+                    <span class="reflection-status" id="reflectionStatus">
+                        Catatan bersifat sementara dan tidak disimpan.
+                    </span>
+
+                    <div class="reflection-buttons">
+                        <button
+                            type="button"
+                            class="btn"
+                            id="clearReflection"
+                        >
+                            Bersihkan
+                        </button>
+
+                        <button
+                            type="button"
+                            class="btn"
+                            id="finishReflection"
+                        >
+                            Selesai
+                        </button>
+                    </div>
+                </div>
+
+                <p
+                    class="reflection-message"
+                    id="reflectionMessage"
+                    role="status"
+                    aria-live="polite"
+                    hidden
+                ></p>
+            </section>
+
+            <section class="reader-finish">
+                <div class="eyebrow">READING COMPLETED</div>
+                <h2>Selesai membaca.</h2>
+
+                <p>
+                    Luangkan waktu sejenak untuk mengingat kembali
+                    gagasan utama artikel ini sebelum melanjutkan
+                    ke materi lainnya.
+                </p>
+
+                <a href="/reader" class="btn">
+                    Kembali ke perpustakaan ↗
+                </a>
+            </section>
+
+        </article>
+
+    </div>
+</main>
+{% endblock %}
+
+{% block scripts %}
+<script>
+(() => {
+    const progressBar = document.getElementById("progressBar");
+    const sections = [
+        ...document.querySelectorAll("[data-reader-section]")
+    ];
+
+    const tocLinks = [
+        ...document.querySelectorAll("#readerToc a")
+    ];
+
+    if (!sections.length) return;
+
+    function updateProgress() {
+        const scrollableHeight =
+            document.documentElement.scrollHeight -
+            window.innerHeight;
+
+        const progress = scrollableHeight > 0
+            ? (window.scrollY / scrollableHeight) * 100
+            : 100;
+
+        progressBar.style.width =
+            Math.min(100, Math.max(0, progress)) + "%";
+    }
+
+    function activateToc(id) {
+        tocLinks.forEach(link => {
+            link.classList.toggle(
+                "active",
+                link.dataset.section === id
+            );
+        });
+    }
+
+    const observer = new IntersectionObserver(entries => {
+        const visibleEntries = entries
+            .filter(entry => entry.isIntersecting)
+            .sort((a, b) =>
+                a.boundingClientRect.top -
+                b.boundingClientRect.top
+            );
+
+        if (visibleEntries.length) {
+            activateToc(visibleEntries[0].target.id);
+        }
+    }, {
+        rootMargin: "-15% 0px -65% 0px",
+        threshold: 0
+    });
+
+    sections.forEach(section => observer.observe(section));
+
+    tocLinks.forEach(link => {
+        link.addEventListener("click", event => {
+            const target = document.getElementById(
+                link.dataset.section
+            );
+
+            if (!target) return;
+
+            event.preventDefault();
+
+            target.scrollIntoView({
+                behavior: "smooth",
+                block: "start"
+            });
+
+            history.replaceState(
+                null,
+                "",
+                "#" + target.id
+            );
+        });
+    });
+
+    window.addEventListener("scroll", updateProgress, {
+        passive: true
+    });
+
+    window.addEventListener("resize", updateProgress);
+
+    updateProgress();
+
+    // Reflection Space
+    const reflectionNotes = document.getElementById("reflectionNotes");
+    const clearReflection = document.getElementById("clearReflection");
+    const finishReflection = document.getElementById("finishReflection");
+    const reflectionMessage = document.getElementById("reflectionMessage");
+
+    if (
+        reflectionNotes &&
+        clearReflection &&
+        finishReflection &&
+        reflectionMessage
+    ) {
+        clearReflection.addEventListener("click", () => {
+            if (!reflectionNotes.value.trim()) return;
+
+            const confirmed = confirm(
+                "Apakah kamu yakin ingin menghapus seluruh catatan?"
+            );
+
+            if (confirmed) {
+                reflectionNotes.value = "";
+                reflectionMessage.hidden = true;
+                reflectionNotes.focus();
+            }
+        });
+
+        finishReflection.addEventListener("click", () => {
+            reflectionMessage.textContent =
+                "Sesi refleksi selesai. Terima kasih telah meluangkan waktu untuk berpikir.";
+
+            reflectionMessage.hidden = false;
+        });
+    }
+
+})();
+
+
+</script>
+{% endblock %}

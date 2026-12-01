@@ -1,0 +1,972 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f4f0e7">
+<title>{% block title %}Ensiklopedia Psikologi | CogniCia{% endblock %}</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<script>
+    (() => {
+        try {
+            const savedTheme = localStorage.getItem("cognicia-theme");
+            const theme = savedTheme === "dark" ? "dark" : "light";
+
+            document.documentElement.dataset.theme = theme;
+        } catch (error) {
+            document.documentElement.dataset.theme = "light";
+        }
+    })();
+</script>
+<style>
+    :root {
+        --inverse-text: #fffdf8;
+        --panel-text: #f4f0e7;
+        --button-text: #fffdf8;
+        --button-outline-text: #292b28;
+        --border: var(--line);
+        --accent: var(--gold);
+        --surface: #fffdf8;
+        --text-soft: #6d685e;
+        --nav-text: #625e54;
+        --header-bg: rgba(244, 240, 231, .94);
+
+        --paper: #f4f0e7;
+        --paper-deep: #ebe4d6;
+        --ink: #242522;
+        --charcoal: #292b28;
+        --gold-brown: #8a6740;
+        --gold: #c29a52;
+        --line: #d9d0c1;
+        --white: #fffdf8;
+        --muted: #777267;
+        --shadow: 0 16px 40px rgba(46, 40, 29, .08);
+        --serif: "Playfair Display", Georgia, "Times New Roman", serif;
+        --sans: "DM Sans", "Segoe UI", sans-serif;
+    }
+
+    :root[data-theme="dark"] {
+        --inverse-text: #e9e5da;
+        --panel-text: #e9e5da;
+        --button-text: #e9e5da;
+        --button-outline-text: #e9e5da;
+        color-scheme: dark;
+
+        --paper: #191c19;
+        --paper-deep: #292d28;
+        --ink: #e9e5da;
+        --charcoal: #292d28;
+        --gold-brown: #d1aa70;
+        --gold: #d5ad70;
+        --line: #41463e;
+        --white: #222621;
+        --muted: #aaa99f;
+        --surface: #222621;
+        --text-soft: #c1bdb2;
+        --nav-text: #c1bdb2;
+        --header-bg: rgba(25, 28, 25, .94);
+
+        --shadow: 0 16px 40px rgba(0, 0, 0, .2);
+    }
+
+    * {
+        box-sizing: border-box;
+    }
+
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        margin: 0;
+        color: var(--ink);
+        background: var(--paper);
+        font-family: var(--sans);
+    }
+
+    a {
+        color: inherit;
+        text-decoration: none;
+    }
+
+    button, input {
+        font: inherit;
+    }
+
+    .site-header {
+        position: sticky;
+        top: 0;
+        z-index: 30;
+        background: rgba(244, 240, 231, .94);
+        backdrop-filter: blur(14px);
+        border-bottom: 1px solid var(--line);
+    }
+
+    .nav-wrap {
+        max-width: 1240px;
+        margin: auto;
+        min-height: 76px;
+        padding: 0 30px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 24px;
+    }
+
+    .brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        font-family: var(--serif);
+        font-size: 1.35rem;
+        font-weight: 700;
+        letter-spacing: -.04em;
+        white-space: nowrap;
+    }
+
+    .brand-mark {
+        width: 36px;
+        height: 36px;
+        display: grid;
+        place-items: center;
+        background: var(--charcoal);
+        color: var(--gold);
+        border-radius: 50%;
+        font-family: var(--sans);
+        font-size: 17px;
+    }
+
+    .nav-links {
+        display: flex;
+        align-items: center;
+        gap: 7px;
+    }
+
+    .nav-links a {
+        padding: 10px 14px;
+        color: #625e54;
+        border-radius: 30px;
+        font-size: .88rem;
+        font-weight: 600;
+        transition: .2s;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+        color: var(--white);
+        background: var(--charcoal);
+    }
+
+    .nav-toggle {
+        display: none;
+        border: 1px solid var(--line);
+        background: var(--white);
+        color: var(--ink);
+        border-radius: 10px;
+        padding: 9px 12px;
+    }
+
+    .page-shell {
+        max-width: 1240px;
+        margin: 0 auto;
+        padding: 54px 30px 80px;
+    }
+
+    .eyebrow {
+        color: var(--gold-brown);
+        font-size: .72rem;
+        font-weight: 700;
+        letter-spacing: .19em;
+        text-transform: uppercase;
+    }
+
+    h1, h2, h3 {
+        font-family: var(--serif);
+        font-weight: 600;
+        letter-spacing: -.035em;
+    }
+
+    h1 {
+        font-size: 56px;
+        line-height: 1.04;
+        margin: 15px 0 20px;
+    }
+
+    h2 {
+        font-size: clamp(1.8rem, 3vw, 2.7rem);
+    }
+
+    h3 {
+        font-size: 1.35rem;
+    }
+
+    .site-header {
+        position: sticky;
+        top: 0;
+        z-index: 1001;
+        transition: transform 0.3s ease;
+    }
+
+    .site-header.nav-hidden {
+        transform: translateY(-100%);
+    }
+
+    #reading-progress-container {
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        width: 100%;
+        height: 4px;
+        background: var(--border-color);
+    }
+
+    #reading-progress-bar {
+        height: 100%;
+        width: 0%;
+        background: var(--accent-color);
+        transition: width 0.1s ease;
+    }
+
+    .lead {
+        max-width: 650px;
+        color: #6d685e;
+        font-size: 1.05rem;
+        line-height: 1.85;
+    }
+
+    .gold-rule {
+        width: 58px;
+        height: 3px;
+        background: var(--gold);
+        margin: 25px 0;
+    }
+
+    .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 9px;
+        padding: 13px 20px;
+        border-radius: 5px;
+        background: var(--charcoal);
+        color: var(--button-text);
+        border: 1px solid var(--charcoal);
+        font-weight: 600;
+        cursor: pointer;
+        transition: .2s;
+    }
+
+    .btn:hover {
+        background: var(--gold-brown);
+        border-color: var(--gold-brown);
+        transform: translateY(-1px);
+    }
+
+    .btn-outline {
+        background: transparent;
+        color: var(--button-outline-text);
+    }
+
+    .btn-outline:hover {
+        color: var(--white);
+    }
+
+    .section-head {
+        display: flex;
+        align-items: end;
+        justify-content: space-between;
+        gap: 20px;
+        margin: 62px 0 22px;
+    }
+
+    .section-head h2 {
+        margin: 8px 0 0;
+    }
+
+    .text-link {
+        color: var(--gold-brown);
+        font-weight: 700;
+        font-size: .9rem;
+    }
+
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    .paper-card {
+        background: var(--white);
+        border: 1px solid var(--line);
+        border-radius: 7px;
+        padding: 25px;
+        box-shadow: var(--shadow);
+    }
+
+    .paper-card h3 {
+        margin: 10px 0;
+    }
+
+    .paper-card p {
+        color: var(--muted);
+        line-height: 1.7;
+    }
+
+    .card-kicker {
+        color: var(--gold-brown);
+        font-size: .7rem;
+        letter-spacing: .14em;
+        text-transform: uppercase;
+        font-weight: 700;
+    }
+
+    .article-list {
+        list-style: none;
+        padding: 0;
+        margin: 18px 0 0;
+    }
+
+    .article-list li {
+        border-top: 1px solid var(--line);
+        padding: 12px 0;
+    }
+
+    .article-list a:hover {
+        color: var(--gold-brown);
+    }
+
+    .hero {
+        display: grid;
+        grid-template-columns: 1.2fr .8fr;
+        align-items: center;
+        gap: 50px;
+    }
+
+    .hero-art {
+        min-height: 390px;
+        background: var(--charcoal);
+        color: var(--paper);
+        border-radius: 8px;
+        padding: 36px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        position: relative;
+        overflow: hidden;
+        box-shadow: var(--shadow);
+    }
+
+    .hero-art:after {
+        content: "";
+        position: absolute;
+        width: 280px;
+        height: 280px;
+        border: 1px solid rgba(194, 154, 82, .45);
+        border-radius: 50%;
+        right: -65px;
+        top: 45px;
+        box-shadow: 0 0 0 25px rgba(194, 154, 82, .05), 0 0 0 55px rgba(194, 154, 82, .04);
+    }
+
+    .hero-art .big-mark {
+        font-family: var(--serif);
+        font-size: 8rem;
+        line-height: 1;
+        color: var(--gold);
+        position: relative;
+        z-index: 1;
+    }
+
+    .hero-art p {
+        max-width: 260px;
+        color: #d8d0c2;
+        line-height: 1.15;
+        position: relative;
+        z-index: 1;
+        font-size: 20px;
+    }
+
+    .stat-row {
+        display: flex;
+        gap: 28px;
+        margin-top: 30px;
+    }
+
+    .stat strong {
+        display: block;
+        font-family: var(--serif);
+        font-size: 1.8rem;
+    }
+
+    .stat span {
+        color: var(--muted);
+        font-size: .78rem;
+    }
+
+    .search-panel {
+        background: var(--charcoal);
+        color: var(--paper);
+        padding: 35px;
+        border-radius: 8px;
+    }
+
+    .search-panel h2 {
+        margin: 0 0 10px;
+    }
+
+    .search-form {
+        display: flex;
+        gap: 10px;
+        margin-top: 22px;
+    }
+
+    .search-form input {
+        flex: 1;
+        min-width: 0;
+        padding: 15px 16px;
+        border: 1px solid #777267;
+        border-radius: 4px;
+        background: var(--surface);
+        color: var(--ink);
+        outline: none;
+    }
+
+    .search-form button {
+        border: 0;
+        border-radius: 4px;
+        background: var(--gold);
+        color: #292b28;
+        padding: 0 22px;
+        font-weight: 700;
+        cursor: pointer;
+    }
+
+    .muted {
+        color: var(--muted);
+    }
+
+    .site-footer {
+        border-top: 1px solid var(--line);
+        padding: 25px 30px;
+        color: var(--muted);
+        text-align: center;
+        font-size: .8rem;
+    }
+
+    .reader-top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        margin-bottom: 15px;
+    }
+
+    .reader-container {
+        display: flex;
+        gap: 18px;
+        overflow-x: auto;
+        overflow-y: hidden;
+        scroll-snap-type: x mandatory;
+        scroll-behavior: smooth;
+        scrollbar-width: thin;
+        padding: 8px 2px 18px;
+    }
+
+    .slide-card {
+        flex: 0 0 min(82vw, 900px);
+        min-height: calc(100vh - 170px);
+        scroll-snap-align: start;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding: clamp(28px, 6vw, 78px);
+        background: var(--white);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        box-shadow: var(--shadow);
+    }
+
+    .slide-card .slide-number {
+        color: var(--gold-brown);
+        letter-spacing: .16em;
+        text-transform: uppercase;
+        font-size: .72rem;
+        font-weight: 700;
+    }
+
+    .slide-card h2 {
+        font-size: clamp(2rem, 4vw, 3.5rem);
+        margin: 18px 0 25px;
+    }
+
+    .slide-card p {
+        font-family: var(--serif);
+        font-size: clamp(1.05rem, 1.7vw, 1.3rem);
+        line-height: 1.95;
+        color: var(--text-soft);
+        white-space: pre-line;
+        max-width: 720px;
+    }
+
+    .reader-controls {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .reader-controls button {
+        border: 1px solid var(--line);
+        background: var(--white);
+        border-radius: 4px;
+        padding: 9px 14px;
+        cursor: pointer;
+    }
+
+    .progress-track {
+        height: 3px;
+        background: var(--paper-deep);
+        margin: 10px 0 20px;
+    }
+
+    .progress-bar {
+        height: 100%;
+        width: 0;
+        background: var(--gold);
+        transition: width .2s;
+    }
+
+    .empty-state {
+        padding: 35px;
+        border: 1px dashed var(--line);
+        color: var(--muted);
+        border-radius: 8px;
+    }
+
+    @media(max-width: 850px) {
+        .nav-wrap {
+            padding: 0 18px;
+            min-height: 68px;
+            flex-wrap: wrap;
+        }
+        .nav-toggle {
+            display: block;
+        }
+        .nav-links {
+            display: none;
+            width: 100%;
+            padding: 0 0 14px;
+            flex-direction: column;
+            align-items: stretch;
+        }
+        .nav-links.open {
+            display: flex;
+        }
+        .nav-links a {
+            border-radius: 5px;
+        }
+        .page-shell {
+            padding: 38px 18px 60px;
+        }
+        .hero {
+            grid-template-columns: 1fr;
+            gap: 28px;
+        }
+        .hero-art {
+            min-height: 260px;
+        }
+        .grid {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+        .reader-container {
+            flex-direction: column;
+            overflow-y: auto;
+            overflow-x: hidden;
+            max-height: none;
+            scroll-snap-type: y mandatory;
+        }
+        .slide-card {
+            flex: 0 0 auto;
+            width: 100%;
+            min-height: calc(100svh - 130px);
+            scroll-snap-align: start;
+        }
+        .reader-controls {
+            display: none;
+        }
+        .reader-top {
+            align-items: flex-start;
+        }
+    }
+
+    @media(max-width: 560px) {
+        .grid {
+            grid-template-columns: 1fr;
+        }
+        .search-form {
+            flex-direction: column;
+        }
+        .search-form button {
+            padding: 14px;
+        }
+        .stat-row {
+            gap: 18px;
+        }
+        .hero-art .big-mark {
+            font-size: 6rem;
+        }
+    }
+    /* DARK MODE */
+
+    .site-header {
+        background: var(--header-bg);
+    }
+
+    .nav-links a {
+        color: var(--nav-text);
+    }
+
+    .nav-toggle {
+        background: var(--surface);
+        color: var(--ink);
+    }
+
+    .lead {
+        color: var(--text-soft);
+    }
+
+    .btn-outline {
+        color: var(--ink);
+    }
+
+    .paper-card,
+    .slide-card {
+        background: var(--surface);
+    }
+
+    .slide-card p {
+        color: var(--text-soft);
+    }
+
+    .search-form input {
+        background: var(--surface);
+        color: var(--ink);
+    }
+
+    .reader-controls button {
+        background: var(--surface);
+        color: var(--ink);
+    }
+
+    .theme-toggle {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 9px 13px;
+        border: 1px solid var(--line);
+        border-radius: 30px;
+        background: var(--surface);
+        color: var(--ink);
+        font-size: .85rem;
+        font-weight: 600;
+        cursor: pointer;
+        transition: .2s;
+    }
+
+    .theme-toggle:hover {
+        border-color: var(--gold);
+        color: var(--gold-brown);
+    }
+
+    @media(max-width: 850px) {
+        .theme-toggle {
+            margin-bottom: 12px;
+            align-self: flex-start;
+        }
+    }
+    .consultation-notice {
+        display: flex;
+        gap: 15px;
+        align-items: flex-start;
+        max-width: 850px;
+        margin: 0 auto 35px;
+        padding: 20px 22px;
+        border: 1px solid var(--gold);
+        border-left: 4px solid var(--gold);
+        border-radius: 8px;
+        background: var(--surface);
+        color: var(--ink);
+    }
+
+    .consultation-notice-icon {
+        font-size: 1.35rem;
+        line-height: 1.5;
+        flex-shrink: 0;
+    }
+
+    .consultation-notice h3 {
+        font-family: var(--sans);
+        font-size: .95rem;
+        letter-spacing: 0;
+        margin: 0 0 7px;
+    }
+
+    .consultation-notice p {
+        color: var(--muted);
+        font-size: .88rem;
+        line-height: 1.75;
+        margin: 0;
+    }
+    /* THEME COLOR FIX */
+
+    body {
+        color: var(--ink);
+        background: var(--paper);
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+        color: var(--ink);
+    }
+
+    p, li, span, label {
+        color: inherit;
+    }
+
+    .site-header {
+        background: var(--header-bg);
+    }
+
+    .nav-links a {
+        color: var(--nav-text);
+    }
+
+    .lead,
+    .slide-card p {
+        color: var(--text-soft);
+    }
+
+    .paper-card,
+    .slide-card {
+        background: var(--surface);
+        color: var(--ink);
+    }
+
+    .search-form input {
+        background: var(--surface);
+        color: var(--ink);
+    }
+
+    .search-form input::placeholder {
+        color: var(--muted);
+    }
+
+    .reader-controls button {
+        background: var(--surface);
+        color: var(--ink);
+    }
+        /* FINAL DARK MODE COLOR FIX */
+
+    /* Komponen dengan latar belakang gelap */
+    .hero-art,
+    .search-panel {
+        color: var(--panel-text);
+    }
+
+    /* Judul di dalam panel gelap */
+    .search-panel h2 {
+        color: var(--panel-text);
+    }
+
+    /* Teks tombol utama */
+    .btn {
+        color: var(--button-text);
+    }
+
+    /* Tombol outline */
+    .btn-outline {
+        color: var(--button-outline-text);
+    }
+
+    /* Navigasi aktif dan hover */
+    .nav-links a:hover,
+    .nav-links a.active {
+        color: var(--inverse-text);
+        background: var(--charcoal);
+    }
+
+    /* Teks pada hero */
+    .hero-art p {
+        color: var(--panel-text);
+    }
+
+    /* Tombol pencarian */
+    .search-form button {
+        color: #292b28;
+    }
+
+    /* Heading dalam kartu */
+    .paper-card h3,
+    .slide-card h2 {
+        color: var(--ink);
+    }
+
+    /* Footer */
+    .site-footer {
+        color: var(--muted);
+    }
+
+    .history-section {
+        margin: 32px 0 48px;
+    }
+
+    .history-list {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .history-item {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        padding: 14px 16px;
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        background: var(--paper);
+        cursor: pointer;
+        transition: background 0.2s ease;
+    }
+
+    .history-item:hover {
+        background: var(--surface);
+    }
+
+    .history-query {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        color: var(--ink);
+        font-size: 0.95rem;
+    }
+
+    .history-query span {
+        color: var(--muted);
+    }
+
+    .history-remove {
+        border: none;
+        background: transparent;
+        color: var(--muted);
+        cursor: pointer;
+        font-size: 1rem;
+    }
+
+</style>
+{% block head %}{% endblock %}
+</head>
+<body>
+<header class="site-header">
+    <div class="nav-wrap">
+        <a class="brand" href="/"><span class="brand-mark">Ψ</span><span>CogniCia</span></a>
+        <button class="nav-toggle" id="navToggle" aria-label="Buka navigasi" aria-expanded="false">Menu ☰</button>
+
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Aktifkan dark mode">
+            <span id="themeIcon">☾</span>
+            <span id="themeLabel">Dark Mode</span>
+        </button>
+        <nav class="nav-links" id="navLinks">
+            <a href="/" class="{% if active_page == 'home' %}active{% endif %}">Home</a>
+            <a href="/materials" class="{% if active_page == 'materials' %}active{% endif %}">Katalog Psikologi</a>
+            <a href="/reader" class="{% if active_page == 'reader' %}active{% endif %}">Mode Baca</a>
+            <a href="/explore" class="{% if active_page == 'explore' %}active{% endif %}">Eksplorasi</a>
+        </nav>
+    </div>
+</header>
+
+
+{% block content %}{% endblock %}
+<footer class="site-footer">CogniCia · Ensiklopedia psikologi untuk memahami manusia dengan lebih baik.</footer>
+<script>
+    const navToggle = document.getElementById("navToggle"), navLinks = document.getElementById("navLinks");
+    navToggle?.addEventListener("click", () => {
+        const opened = navLinks.classList.toggle("open");
+        navToggle.setAttribute("aria-expanded", String(opened));
+    });
+    document.addEventListener("DOMContentLoaded", () => {
+        const navbar = document.querySelector(".site-header");
+        const reader = document.querySelector(".reader-container");
+
+        if (!navbar) return;
+
+        const showNavbar = () => navbar.classList.remove("nav-hidden");
+        const hideNavbar = () => navbar.classList.add("nav-hidden");
+
+        // Navbar muncul ketika kursor mendekati bagian atas layar
+        document.addEventListener("mousemove", (e) => {
+                if (e.clientY <= 80) showNavbar();
+        });
+
+        // Scroll halaman utama
+        window.addEventListener("scroll", () => {
+            window.scrollY <= 5 ? showNavbar() : hideNavbar();
+        }, { passive: true });
+
+        // Scroll di dalam mode membaca
+        if (reader) {
+            reader.addEventListener("scroll", () => {
+                const isMobile = window.matchMedia("(max-width: 850px)").matches;
+                const position = isMobile ? reader.scrollTop : reader.scrollLeft;
+
+                position <= 5 ? showNavbar() : hideNavbar();
+            }, { passive: true });
+        }
+
+        navbar.addEventListener("mouseenter", showNavbar);
+
+        if (window.scrollY > 5) hideNavbar();
+    });
+
+    // DARK MODE TOGGLE
+
+    const themeToggle = document.getElementById("themeToggle");
+    const themeIcon = document.getElementById("themeIcon");
+    const themeLabel = document.getElementById("themeLabel");
+
+    function updateThemeButton() {
+        const isDark = document.documentElement.dataset.theme === "dark";
+
+        if (!themeToggle || !themeIcon || !themeLabel) return;
+
+        themeIcon.textContent = isDark ? "☀" : "☾";
+        themeLabel.textContent = isDark ? "Light Mode" : "Dark Mode";
+
+        themeToggle.setAttribute(
+            "aria-label",
+            isDark ? "Aktifkan light mode" : "Aktifkan dark mode"
+        );
+    }
+
+    updateThemeButton();
+
+    themeToggle?.addEventListener("click", () => {
+        const currentTheme = document.documentElement.dataset.theme;
+        const nextTheme = currentTheme === "dark" ? "light" : "dark";
+
+        document.documentElement.dataset.theme = nextTheme;
+
+        try {
+            localStorage.setItem("cognicia-theme", nextTheme);
+        } catch (error) {
+            console.warn("Preferensi tema tidak dapat disimpan.");
+        }
+
+        updateThemeButton();
+    });
+</script>
+{% block scripts %}{% endblock %}
+
+</body>
+</html>

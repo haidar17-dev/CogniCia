@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% if active_article %}{{ active_article.title }} - PsycheWiki{% else %}Ensiklopedia Psikologi Ramah Awam{% endif %}</title>
+    <style>
+        :root {
+            --bg-color: #f8fafc;
+            --text-color: #1e293b;
+            --primary: #4f46e5;
+            --card-bg: #ffffff;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background: white;
+            padding: 1rem 2rem;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header a {
+            text-decoration: none;
+            color: var(--text-color);
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        /* Search Form */
+        .search-box {
+            display: flex;
+            gap: 0.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .search-box input {
+            flex: 1;
+            padding: 0.75rem;
+            border: 1px solid #cbd5e1;
+            border-radius: 8px;
+            font-size: 1rem;
+        }
+
+        .search-box button {
+            padding: 0.75rem 1.5rem;
+            background-color: var(--primary);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        /* Category Catalog Style (Wiki Style) */
+        .category-card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 12px;
+            margin-bottom: 1.5rem;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+
+        .category-card h3 {
+            margin-top: 0;
+            color: var(--primary);
+        }
+
+        .category-card ul {
+            padding-left: 20px;
+        }
+
+        .category-card li {
+            margin-bottom: 0.5rem;
+        }
+
+        .category-card a {
+            color: #334155;
+            text-decoration: none;
+        }
+
+        .category-card a:hover {
+            color: var(--primary);
+            text-decoration: underline;
+        }
+
+        /* FITUR UNGGULAN: Adaptive Scrolling (Mobile) & Sliding (Desktop) */
+        .reader-container {
+            display: flex;
+            gap: 1.5rem;
+            padding: 1rem 0;
+            scroll-snap-type: y mandatory; /* Vertikal di Mobile */
+            overflow-y: auto;
+            max-height: 75vh;
+        }
+
+        .slide-card {
+            min-width: 100%;
+            min-height: 350px;
+            background: var(--card-bg);
+            border-radius: 12px;
+            padding: 2.5rem;
+            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);
+            scroll-snap-align: start;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .slide-card h3 {
+            color: var(--primary);
+            margin-top: 0;
+        }
+
+        /* Desktop Mode: Berubah jadi Horizontal Sliding */
+        @media (min-width: 768px) {
+            .reader-container {
+                overflow-x: auto;
+                overflow-y: hidden;
+                scroll-snap-type: x mandatory;
+            }
+            .slide-card {
+                min-width: 650px;
+            }
+        }
+
+        .back-btn {
+            display: inline-block;
+            margin-bottom: 1rem;
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="/">🧠 PsycheWiki</a>
+    </header>
+
+    <div class="container">
+        
+        <!-- KONDISI 1: JIKA SEDANG MEMBUKA HALAMAN BACA ARTIKEL -->
+        {% if active_article %}
+            <a href="/" class="back-btn">&larr; Kembali ke Beranda & Kategori</a>
+            <h1>{{ active_article.title }}</h1>
+            
+            <div class="reader-container">
+                {% for slide in active_article.content_json %}
+                <div class="slide-card">
+                    <h3>Bagian {{ slide.slide }}: {{ slide.title }}</h3>
+                    <p>{{ slide.text }}</p>
+                </div>
+                {% endfor %}
+            </div>
+
+        <!-- KONDISI 2: JIKA BERADA DI HALAMAN UTAMA (HOME & KATALOG) -->
+        {% else %}
+            <h1>Ensiklopedia Psikologi Ramah Awam</h1>
+            <p>Cari istilah psikologi atau fenomena keseharianmu di bawah ini, atau pilih dari katalog kategori.</p>
+
+            <!-- Form Pencarian Dinamis (Menghubungkan ke Gemini AI jika belum ada) -->
+            <form action="/search" method="POST" class="search-box">
+                <input type="text" name="query" placeholder="Contoh: Zeigarnik Effect, Kenapa suka overthinking?..." required>
+                <button type="submit">Cari</button>
+            </form>
+
+            <!-- Daftar Kategori & Artikel (Dokumentasi ala Wikipedia) -->
+            <div class="category-list">
+                {% for cat in categories %}
+                <div class="category-card">
+                    <h3>{{ cat.name }}</h3>
+                    <p><small>{{ cat.description }}</small></p>
+                    <ul>
+                        {% if cat.articles %}
+                            {% for art in cat.articles %}
+                            <li><a href="/article/{{ art.slug }}">{{ art.title }}</a></li>
+                            {% endfor %}
+                        {% else %}
+                            <li><em>Belum ada materi di kategori ini. Yuk cari topik baru di atas!</em></li>
+                        {% endif %}
+                    </ul>
+                </div>
+                {% endfor %}
+            </div>
+        {% endif %}
+
+    </div>
+
+</body>
+</html>

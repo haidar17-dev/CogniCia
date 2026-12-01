@@ -1,0 +1,43 @@
+
+[
+  {
+    "name": "Pengantar & Perilaku Manusia",
+    "slug": "human-behavior",
+    "description": "Pengantar ilmu psikologi, perilaku, emosi, kebiasaan, dan proses berpikir manusia."
+  },
+  {
+    "name": "Psikologi Kognitif",
+    "slug": "cognitive-psychology",
+    "description": "Proses berpikir, memori, perhatian, persepsi, pembelajaran, dan pengambilan keputusan."
+  },
+  {
+    "name": "Psikologi Sosial",
+    "slug": "social-psychology",
+    "description": "Pengaruh lingkungan sosial terhadap pikiran, perasaan, dan perilaku manusia."
+  },
+  {
+    "name": "Psikologi Perkembangan",
+    "slug": "developmental-psychology",
+    "description": "Perubahan psikologis dan perilaku manusia sepanjang rentang kehidupan."
+  },
+  {
+    "name": "Psikologi Kepribadian",
+    "slug": "personality-psychology",
+    "description": "Karakteristik, sifat, teori, dan perbedaan kepribadian manusia."
+  },
+  {
+    "name": "Psikologi Klinis",
+    "slug": "clinical-psychology",
+    "description": "Kesehatan mental, asesmen psikologis, psikoterapi, dan gangguan psikologis."
+  },
+  {
+    "name": "Psikologi Pendidikan",
+    "slug": "educational-psychology",
+    "description": "Proses belajar, motivasi, perkembangan peserta didik, dan lingkungan pendidikan."
+  },
+  {
+    "name": "Psikologi Biologis & Neuropsikologi",
+    "slug": "neuropsychology",
+    "description": "Hubungan otak, sistem saraf, hormon, dan proses biologis dengan perilaku."
+  }
+]
