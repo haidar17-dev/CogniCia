@@ -1,24 +1,52 @@
-
 {% extends "base.html" %}
-{% block title %}Eksplorasi | CogniCia{% endblock %}
+{% block title %}Search & Explore | CogniCia{% endblock %}
+
+{% block head %}
+<style>
+.explore-intro { max-width: 780px; }
+.explore-intro h1 { margin-bottom: 14px; }
+.explore-search-note { color: var(--muted); font-size: .9rem; line-height: 1.7; margin-top: 12px; }
+.explore-categories { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0 26px; }
+.explore-filter {
+    border: 1px solid var(--border); background: transparent; color: var(--ink);
+    border-radius: 30px; padding: 9px 15px; cursor: pointer; font: inherit; font-size: .86rem;
+    transition: .2s ease;
+}
+.explore-filter:hover, .explore-filter.active {
+    background: var(--ink); color: var(--paper); border-color: var(--ink);
+}
+.explore-card { display: flex; flex-direction: column; min-height: 205px; }
+.explore-card .card-kicker { color: var(--muted); font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; margin-bottom: 12px; }
+.explore-card h3 { margin-bottom: 18px; }
+.explore-card .text-link { margin-top: auto; align-self: flex-start; }
+.explore-card[hidden] { display: none !important; }
+.explore-empty { display: none; padding: 28px; text-align: center; border: 1px dashed var(--border); border-radius: 12px; color: var(--muted); }
+.explore-category-count { color: var(--muted); font-size: .82rem; margin-left: 5px; }
+@media (max-width: 650px) {
+    .explore-categories { gap: 8px; }
+    .explore-filter { padding: 8px 12px; font-size: .82rem; }
+}
+</style>
+{% endblock %}
 
 {% block content %}
 <main class="page-shell">
-    <div class="eyebrow">Search & explore</div>
-    <h1>Rasa ingin tahu<br><em>adalah titik awal.</em></h1>
-    <p class="lead">Temukan materi yang sudah ada atau ajukan topik baru lalu menyimpannya ke katalog.</p>
-    <div class="gold-rule"></div>
+    <div class="explore-intro">
+        <div class="eyebrow">Search & Explore</div>
+        <h1>Rasa ingin tahu<br><em>adalah titik awal.</em></h1>
+        <p class="lead">Temukan materi yang sudah tersedia, jelajahi bidang psikologi, atau ajukan fenomena baru untuk dieksplorasi bersama AI.</p>
+        <div class="gold-rule"></div>
+    </div>
 
     <section class="search-panel">
-        <h2>Topik apa yang ingin kamu cari?</h2>
-        <p style="color:#c9c1b4">Masukkan istilah, teori, atau fenomena yang ingin dipahami.</p>
-
+        <h2>Topik apa yang ingin kamu pahami?</h2>
+        <p style="color:#c9c1b4">Masukkan istilah, teori, atau fenomena sehari-hari. CogniCia akan mencari materi yang relevan; jika belum tersedia, AI dapat membantu menyusun materi eksplorasi.</p>
         <form class="search-form" action="/search" method="post">
             <input autocomplete="off" name="query" type="text"
-                placeholder="Contoh: confirmation bias, memori jangka pendek..."
-                required autofocus>
-            <button type="submit">Cari topik dengan AI ↗</button>
+                placeholder="Contoh: confirmation bias, memori jangka pendek..." required>
+            <button type="submit">Jelajahi topik ↗</button>
         </form>
+        <p class="explore-search-note">Hasil eksplorasi AI merupakan materi edukasi, bukan alat diagnosis psikologis.</p>
     </section>
 
     <section class="history-section" id="searchHistorySection" style="display: none;">
@@ -27,32 +55,52 @@
                 <div class="eyebrow">Recently searched</div>
                 <h2>Riwayat pencarian</h2>
             </div>
-            <button type="button" class="text-link" id="clearHistory">
-                Hapus semua
-            </button>
+            <button type="button" class="text-link" id="clearHistory">Hapus semua</button>
         </div>
-
         <div class="history-list" id="searchHistoryList"></div>
     </section>
 
-    <div class="section-head">
-        <div>
-            <div class="eyebrow">Already in the library</div>
-            <h2>Materi yang tersedia</h2>
+    <section style="margin-top: 48px;">
+        <div class="section-head">
+            <div>
+                <div class="eyebrow">Explore by field</div>
+                <h2>Kategori psikologi</h2>
+            </div>
+            <span class="muted">{{ categories|length }} kategori</span>
         </div>
-        <a class="text-link" href="/materials">Katalog lengkap ↗</a>
-    </div>
+        <div class="explore-categories" id="categoryFilters">
+            <button type="button" class="explore-filter active" data-filter="all">Semua materi</button>
+            {% for cat in categories %}
+            <button type="button" class="explore-filter" data-filter="{{ cat.slug }}">
+                {{ cat.name }} <span class="explore-category-count">{{ cat.articles|length }}</span>
+            </button>
+            {% endfor %}
+        </div>
+    </section>
 
-    <section class="grid">
-        {% for art in articles %}
-        <article class="paper-card">
-            <div class="card-kicker">Artikel {{ "%02d"|format(loop.index) }}</div>
-            <h3>{{ art.title }}</h3>
-            <a class="text-link" href="/reader/{{ art.slug }}">Buka materi ↗</a>
-        </article>
-        {% else %}
-        <div class="empty-state">Belum ada artikel tersimpan. Temukan topik pertama Anda dengan bantuan AI.</div>
-        {% endfor %}
+    <section style="margin-top: 34px;">
+        <div class="section-head">
+            <div>
+                <div class="eyebrow">The psychology library</div>
+                <h2>Seluruh materi</h2>
+            </div>
+            <span class="muted">{{ articles|length }} artikel</span>
+        </div>
+        <div class="grid" id="articleGrid">
+            {% for cat in categories %}
+                {% for art in cat.articles %}
+                <article class="paper-card explore-card" data-category="{{ cat.slug }}">
+                    <div class="card-kicker">{{ cat.name }}</div>
+                    <h3>{{ art.title }}</h3>
+                    <a class="text-link" href="/reader/{{ art.slug }}">Baca materi ↗</a>
+                </article>
+                {% endfor %}
+            {% endfor %}
+        </div>
+        <div class="explore-empty" id="articleEmptyState">Belum ada materi dalam kategori ini.</div>
+        {% if not articles %}
+        <div class="empty-state">Belum ada artikel tersimpan. Mulailah dengan mencari topik yang ingin kamu pahami.</div>
+        {% endif %}
     </section>
 </main>
 
@@ -60,12 +108,12 @@
 document.addEventListener("DOMContentLoaded", () => {
     const form = document.querySelector(".search-form");
     const input = form?.querySelector('input[name="query"]');
-
     const historySection = document.getElementById("searchHistorySection");
     const historyList = document.getElementById("searchHistoryList");
     const clearButton = document.getElementById("clearHistory");
-
-    if (!form || !input || !historySection || !historyList || !clearButton) return;
+    const filterButtons = document.querySelectorAll(".explore-filter");
+    const articleCards = document.querySelectorAll(".explore-card");
+    const emptyState = document.getElementById("articleEmptyState");
 
     const STORAGE_KEY = "cognicia_search_history";
     const MAX_HISTORY = 10;
@@ -84,71 +132,71 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     function renderHistory() {
+        if (!historySection || !historyList) return;
         const history = getHistory();
         historyList.innerHTML = "";
-
-        if (history.length === 0) {
-            historySection.style.display = "none";
-            return;
-        }
-
-        historySection.style.display = "block";
+        historySection.style.display = history.length ? "block" : "none";
 
         history.forEach((query, index) => {
             const item = document.createElement("div");
             item.className = "history-item";
-
             const queryContainer = document.createElement("div");
             queryContainer.className = "history-query";
-
             const clock = document.createElement("span");
             clock.textContent = "◷";
-
             const text = document.createElement("span");
             text.textContent = query;
-
             queryContainer.append(clock, text);
-
             queryContainer.addEventListener("click", () => {
-                input.value = query;
-                form.requestSubmit();
+                if (input && form) {
+                    input.value = query;
+                    form.requestSubmit();
+                }
             });
-
             const removeButton = document.createElement("button");
             removeButton.className = "history-remove";
             removeButton.type = "button";
             removeButton.textContent = "×";
             removeButton.setAttribute("aria-label", "Hapus riwayat " + query);
-
             removeButton.addEventListener("click", () => {
                 const updated = getHistory();
                 updated.splice(index, 1);
                 saveHistory(updated);
                 renderHistory();
             });
-
             item.append(queryContainer, removeButton);
             historyList.appendChild(item);
         });
     }
 
-    form.addEventListener("submit", () => {
-        const query = input.value.trim();
-        if (!query) return;
+    if (form && input) {
+        form.addEventListener("submit", () => {
+            const query = input.value.trim();
+            if (!query) return;
+            let history = getHistory();
+            history = history.filter(item => item.toLowerCase() !== query.toLowerCase());
+            history.unshift(query);
+            saveHistory(history.slice(0, MAX_HISTORY));
+        });
+    }
 
-        let history = getHistory();
-
-        history = history.filter(
-            item => item.toLowerCase() !== query.toLowerCase()
-        );
-
-        history.unshift(query);
-        saveHistory(history.slice(0, MAX_HISTORY));
-    });
-
-    clearButton.addEventListener("click", () => {
+    clearButton?.addEventListener("click", () => {
         localStorage.removeItem(STORAGE_KEY);
         renderHistory();
+    });
+
+    filterButtons.forEach(button => {
+        button.addEventListener("click", () => {
+            const selected = button.dataset.filter;
+            filterButtons.forEach(item => item.classList.toggle("active", item === button));
+            let visibleCount = 0;
+            articleCards.forEach(card => {
+                const visible = selected === "all" || card.dataset.category === selected;
+                card.hidden = !visible;
+                if (visible) visibleCount += 1;
+            });
+            if (emptyState) emptyState.style.display = visibleCount ? "none" : "block";
+        });
     });
 
     renderHistory();
